@@ -1,0 +1,128 @@
+# Organising My Shit (OMS) — Project Bible
+
+**Project:** Documenting My Shit / OMS  
+**Repository:** https://github.com/boleary1599-wq/documenting-my-shhh  
+**Live hub:** https://boleary1599-wq.github.io/documenting-my-shhh/  
+**Master Bible Index:** https://docs.google.com/document/d/1qo2sspFOyT3Ao56d7TBevvuEE7MuNqVBDKHQamaUDTo/edit  
+**Created:** 1 December 2026
+
+## 1. Purpose
+
+OMS is Brendan's personal project hub: a deliberately minimal, visual constellation of independent projects and working areas. It is a doorway and orientation tool, not a replacement for project Bibles, source repositories, or working documents. Each project retains its own authoritative materials.
+
+The hub should make it easy to move between active projects without turning into a conventional dashboard full of status panels, explanatory filler, or unnecessary controls.
+
+## 2. Design principles
+
+- Preserve the sparse, dark, space-like visual language.
+- Black background, restrained grey/white monospace labels, subtle stars.
+- Projects are positioned as a constellation rather than presented as a conventional list or grid.
+- Keep labels legible and uncluttered; avoid filler copy.
+- Preserve the independent spatial groupings and their mobile layouts.
+- Make only small, deliberate changes. Do not redesign or reorganise the constellation without Brendan's direction.
+- The two inspirational quotations sit in a separate header above the constellation, not inside its coordinate system.
+
+## 3. Current hub structure
+
+The current `index.html` contains these areas and doorways:
+
+### Education constellation
+- PYP curriculum / PYPC — currently a placeholder link (`#`).
+- Number Fluency — local `number-fluency.html` page.
+- CBIM — local `cbim.html` page.
+- Coaching — currently a placeholder link (`#`).
+- Podlessons — Kimcast podlesson page.
+
+### Podcasts and discussion
+- Maudecast — published Maudecast Extended Universe site.
+- F.A.L.L.O.U.T. — published podcast site.
+- REED — Podbean.
+- ZAZZ — its Google Docs project document.
+- Podcast menu is a small constellation of its own; preserve its dropdown/hover/focus behaviour.
+
+### Arts constellation
+- Art — OLEARY1599 ART website.
+- Music — currently a placeholder link (`#`).
+- Writing — currently a placeholder link (`#`).
+- Comics — Great British Boys' Comic Archive.
+
+### Other independent doorways
+- Map Lite — currently a placeholder link (`#`).
+- GRR cluster — GRR1, GRR2 and cardboard project labels; current visible labels are not ordinary external links.
+- SEO — Google Search Console.
+- CA$H — Fourthwall store administration.
+
+The constellation and exact positions are defined in `index.html`; the list above is descriptive, not a mandate to move items.
+
+## 4. Inspirational header
+
+The header currently displays:
+
+1. “You will get to it.”
+2. “Don't be afraid of anyone. Get a really good bullshit detector. And be really, really tender.”
+
+The second quotation is attributed on the page to **Laurie Anderson & Lou Reed**, following Brendan's explicit correction. Keep the header separate from the constellation layout. Do not silently rewrite either quotation or its attribution.
+
+## 5. Working-chat links
+
+The page has a browser-local working-chat mechanism. It adds a small chat control beside supported project doorways and selected cluster items.
+
+- A user can save a private ChatGPT conversation URL in browser local storage for that item.
+- Clicking an existing chat control opens the saved conversation.
+- Shift-click allows the URL to be edited; a blank value clears it.
+- Accepted URLs are private ChatGPT conversation links matching `https://chatgpt.com/c/...`.
+- The Number Fluency item has a code-level default conversation URL; other items generally rely on browser-local values.
+- These links are browser-local, not a server-side shared database. Different browsers/devices will not automatically share them.
+- Never publish private conversation URLs to the public website without explicit confirmation.
+- When migrating a project chat, follow the Master Bible Index migration protocol: verify the new chat first, then update that project's Working Chat link and verify the target.
+
+## 6. CA$H / merchandising
+
+The CA$H doorway currently points to:
+
+https://admin.fourthwall.com/store/oleary1599/
+
+It is an administration doorway, not a public product listing or checkout. No products are represented as published by this checkpoint. Keep the distinction clear: a link to shop administration does not mean a product is live.
+
+## 7. Technical structure and editing rules
+
+- The live hub is a GitHub Pages site built from the repository's static HTML.
+- Main page: `index.html`.
+- Supporting local pages currently include `cbim.html` and `number-fluency.html`.
+- Most layout and responsive positioning are implemented in the page's CSS; the constellation has accumulated successive CSS overrides. Inspect the final cascade before changing positions.
+- The working-chat controls are injected by the page's JavaScript and use browser `localStorage`.
+- Preserve existing URLs, labels, chat behaviour, and unrelated markup when making a small change.
+- Avoid wholesale rewrites of `index.html` for minor updates.
+- After every edit, fetch the changed source from GitHub and verify the exact change and preservation of nearby functionality.
+- Source verification is not the same as live visual verification. Check the deployed site separately where possible and report deployment/rendering uncertainty honestly.
+
+## 8. Current checkpoint — 1 December 2026
+
+### Verified in repository source
+- Inspirational header is present above the constellation.
+- “You will get to it.” is present.
+- The Laurie Anderson / Lou Reed quotation is present with attribution “Laurie Anderson & Lou Reed”.
+- CA$H doorway points to the Fourthwall administration URL.
+- Desktop and mobile CSS positioning rules exist for CA$H.
+- CA$H is included in the shared doorway working-chat injection selector.
+- Latest relevant commits:
+  - `0d480dd87b11942fc461422e99fc16268a172557` — inspirational quotes.
+  - `4bc4fbe04e2c257920d2ab55836c443e105510d9` — CA$H doorway and attribution correction.
+
+### Not yet verified
+- Live visual rendering of the header and CA$H position.
+- Successful live click-through to Fourthwall administration.
+- Current GitHub Pages deployment status.
+
+### Next small jobs
+1. Visually inspect the live hub on desktop and mobile; adjust only if something is genuinely broken.
+2. Check the CA$H doorway opens the intended Fourthwall admin page when Brendan is signed in.
+3. Review placeholder doorways (PYPC, Coaching, Music, Writing, Map Lite) and decide whether to connect, remove, or retain each.
+4. Check that working-chat controls remain usable after any future constellation changes.
+5. Keep this Bible and the Master Bible Index in sync when a material OMS change is completed.
+
+## 9. Governance
+
+The Master Bible Index is the project-routing gateway. This file is the dedicated OMS project record. Update this Bible after significant verified changes, and update the Master Bible Index when the Bible location or a major checkpoint changes.
+
+**Do not claim completion based only on a successful source edit. Verify the resulting repository state, and distinguish source verification from live deployment and visual checks.**
