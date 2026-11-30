@@ -126,3 +126,9 @@ It is an administration doorway, not a public product listing or checkout. No pr
 The Master Bible Index is the project-routing gateway. This file is the dedicated OMS project record. Update this Bible after significant verified changes, and update the Master Bible Index when the Bible location or a major checkpoint changes.
 
 **Do not claim completion based only on a successful source edit. Verify the resulting repository state, and distinguish source verification from live deployment and visual checks.**
+
+## 10. Lyrics quick capture — 1 December 2026
+
+Destination: https://docs.google.com/document/d/10twtwM67jpEb0QT98lS0Xd4sFUOpHvvHXJMnqabmW6U/edit (2026 Lyrics).
+
+When Brendan sends a message beginning `LYRICS:`, append the remaining text verbatim to the bottom of this document, date-stamped, preserving line breaks, spelling and punctuation. Do not critique or rewrite. Verify the appended text before confirming. This is a ChatGPT workflow requiring connected Drive access and retrieval of this instruction; an OS-wide capture shortcut is not yet configured. Do not publish lyrics to GitHub.
