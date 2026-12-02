@@ -142,3 +142,7 @@ Backup checkpoint: corrected `OMS – Patreon.automa (1).json` received and pars
 ## 12. MCEU LinkedIn — 2 December 2026
 
 Added a small LinkedIn shortcut beneath the Maudecast link in the podcast constellation, preserving the original project link, working-chat key and existing positions. Target: https://www.linkedin.com/company/the-maudecast-extended-universe/ . Source readback verified; live desktop/mobile rendering pending. Museum footer link also committed in Maudecast repository (d280ca0c5349c1df8a96439dcc3884048fa3aee0). No private address published.
+
+## 13. Management strip — 2 December 2026
+
+User approved NOW, INBOX, WAITING and QUICK WINS above the constellation. Implemented as a compact collapsed-by-default strip with counts, add, move and Done controls; tasks stored only in browser localStorage (oms-desk-v1), no private tasks published, no paid backend. Done removes the item; no history or automatic connector synchronization yet. Commit e2ba5c1d1b1e75c6bf82a6c4e44697f9d13f303c. Exact source readback passed and removing the inserted block reproduces the original index.html byte-for-byte. Live page retrieval failed; deployment, visual and interactive browser tests pending. Next test add/move/Done/reload and mobile layout before integrating automated inbox or priorities.
