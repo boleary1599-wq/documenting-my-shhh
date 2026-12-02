@@ -146,3 +146,6 @@ Added a small LinkedIn shortcut beneath the Maudecast link in the podcast conste
 ## 13. Management strip — 2 December 2026
 
 User approved NOW, INBOX, WAITING and QUICK WINS above the constellation. Implemented as a compact collapsed-by-default strip with counts, add, move and Done controls; tasks stored only in browser localStorage (oms-desk-v1), no private tasks published, no paid backend. Done removes the item; no history or automatic connector synchronization yet. Commit e2ba5c1d1b1e75c6bf82a6c4e44697f9d13f303c. Exact source readback passed and removing the inserted block reproduces the original index.html byte-for-byte. Live page retrieval failed; deployment, visual and interactive browser tests pending. Next test add/move/Done/reload and mobile layout before integrating automated inbox or priorities.
+
+## 14. Brax — 3 December 2026
+Added independent brax doorway to the Brax Bible, with desktop/mobile positioning and existing generic working-chat control. Exact index source readback passed; live rendering pending. No private chat URL published. Hourly Gmail response alerts active in ChatGPT.
