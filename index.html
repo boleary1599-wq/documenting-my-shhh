@@ -65,6 +65,22 @@
   .diarization{top:75%;left:39%;font-size:17px}
   .diarization-docs{top:82%;left:39%;font-size:11px}
 }
+
+/* Final collision-proof layout: audio tools and GRR occupy separate zones. */
+.grr-cluster{top:84% !important;left:84% !important;transform:translateX(-50%) !important;width:190px;text-align:center;white-space:normal}
+.grr-cluster strong{display:block;margin-bottom:8px}
+.grr-pages{display:flex;justify-content:center;gap:18px;margin:0 0 8px}
+.grr-pages .chat-pair{display:inline-flex;align-items:center;gap:5px}
+.grr-cardboard{display:inline-block;margin-top:2px}
+.diarization{top:74% !important;left:43% !important}
+.diarization-docs{top:80% !important;left:43% !important}
+@media(max-width:600px){
+ .grr-cluster{top:88% !important;left:50% !important;width:210px}
+ .grr-pages{gap:22px}
+ .diarization{top:74% !important;left:10% !important}
+ .diarization-docs{top:80% !important;left:10% !important}
+}
+
 </style></head><body>
 <header class="oms-motto" aria-label="Inspirational quotes"><p>“You will get to it.”</p><blockquote>“Don't be afraid of anyone. Get a really good bullshit detector. And be really, really tender.”<cite>— Laurie Anderson &amp; Lou Reed</cite></blockquote><button class="patreon-launch" type="button" onclick="navigator.clipboard.writeText('chrome-extension://infppggnoaenmfagbfknfkancpbljcca/execute.html#/GxM-8ZhBp1SG_G735FIil').then(()=>{this.textContent='Patreon link copied — paste into Chrome address bar'}).catch(()=>prompt('Copy Patreon launch URL','chrome-extension://infppggnoaenmfagbfknfkancpbljcca/execute.html#/GxM-8ZhBp1SG_G735FIil'))">Patreon automation ↗ copy launch link</button></header>
 <section id="oms-desk" aria-label="Management" style="max-width:760px;margin:8px auto;padding:8px 16px;text-align:center"><nav id="oms-tabs" aria-label="Task categories"></nav><div id="oms-panel" hidden style="text-align:left;padding:12px 0"><form id="oms-add" style="display:flex;gap:8px"><input id="oms-task" required placeholder="Add an item" aria-label="New task" style="flex:1;min-width:0"><button>Add</button></form><ul id="oms-items" style="list-style:none;padding:0"></ul><small>Saved in this browser only.</small></div></section>
