@@ -244,3 +244,15 @@ Committed to `boleary1599-wq/one-take-studio`: `bab2fe81c44fe48c3b6cf1adab4fc8be
 ## 22. One Take Studio — microphone state hardening (5 December 2026)
 
 User reported that the Enable microphone control reappeared during the recording workflow. Updated `one-take-studio/009b.html` to check for a live audio track before treating the microphone as connected; handle an audio track ending unexpectedly with a clear reconnect message; keep the microphone connected after finishing a take; and enable another recording only when the stream remains live. Explicit Disable still disconnects the microphone. Source commit: `df812b235ada228724ee1ecd52b9b4f9f8b92f40`. Re-fetched source verified the live-track check, ended-track handler and post-take status. A live browser test is still required; use the cache-busting URL and confirm the control remains Disable microphone after a take.
+
+
+## 23. Meat Lottery — vocal capture engineering update (5 December 2026)
+
+Updated the 009B recorder source to capture the processed microphone signal rather than the unprocessed hardware stream. Added adjustable input gain (0.5×–4×, default 2× / approximately +6 dB), a gentle dynamics compressor (threshold −24 dB, ratio 3:1, soft knee, fast attack and moderate release), and maximum playback element volume. The live meter remains connected to the pre-gain microphone signal. The recorder now uses a dedicated Web Audio MediaStreamDestination for the processed vocal capture. Source commit: `818f1b2bc248cf4d0a79b837695849f2214d6a8c`; source re-fetch verified the compressor, gain control and processed-stream MediaRecorder input.
+
+Outstanding and not to be represented as complete:
+- Microphone re-prompt: browser permission is controlled by Chrome. `getUserMedia` is called once per page session; if Chrome site permission is set to Ask, or the page is reloaded, Chrome may prompt again. User must set site Microphone permission to Allow. Persistent stream after repeated takes still requires a live test on the user's machine.
+- Backing: existing 009B master remains a 27.45-second prototype at 105 BPM, not a full-length song. Do not loop it and call that a finished arrangement. Compose and render a genuinely developed full-length arrangement before the next proper vocal take.
+- Vocal timing: no user vocal take has been received or found in Drive. No timing correction, phrase alignment, pitch correction or comping has yet been performed. These require the actual raw vocal file. Once received, preserve raw and create a separate edited copy; detect phrase onsets against the backing, align phrase-level timing with stretch/compress and crossfades, then audition and verify intelligibility/artifacts.
+- Vocal level: the new gain/compression path is code-verified only; it still needs a five-second test recording and playback-level check. Adjust gain to avoid clipping.
+- Direct Drive upload: must still be tested end-to-end; do not tell user to record a full take until backing duration, capture level, microphone behaviour and upload are verified.
