@@ -272,3 +272,7 @@ Homepage inspected: 18 destinations (PYPC, coaching, podlessons, Maudecast, Fall
 
 ## 26A — Four Bible gateways linked
 5 December 2026: coaching, art, fallout and maudecast hub pages created and exact content read back. Homepage links to all four verified. Existing working destinations retained except coaching which was already a placeholder. Maudecast editorial and continuity Bibles linked. Seven of eighteen destinations now expose Bible routes. Eleven remain to resolve. Target Bible URLs sourced from Master Bible Index; individual target availability and live deployment not tested in this pass.
+
+
+## 26B — Writing gateway and remaining Bible search
+5 December 2026: searched Drive for PYPC, Podlesson, REED, diarization, comic archive, CBIM, number fluency, MAP Lite, SEO, CA$H and writing. Writing hub now links existing PROCESS, K.E.E..R.Y. Logs and Record Blog Bibles; exact hub and homepage link verified. Eight of eighteen destinations now have Bible routes. Ten unresolved: PYPC, Podlessons, REED, speaker ID, comics, CBIM, number fluency, MAP Lite, SEO, CA$H. Drive search did not establish dedicated Bibles for these; repository inventory still needed before creating missing Bibles. Writing collection not exhaustive; live deployment unverified.
