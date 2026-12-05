@@ -232,3 +232,10 @@ Reworked the crowded Arts/GRR area after visual inspection of Brendan's screensh
 
 
 Layout correction: the first speaker-ID/GRR arrangement still collided in the rendered page. Reworked the final CSS so the speaker-ID doorway and pyannote docs occupy a separate audio area, while the GRR block is independently centred in its own lower/right zone on desktop and its own lower row on mobile. GRR1/GRR2 chat controls remain inline within their respective catalogue labels. Source commit: `76bd20b375a2de2ec5a90a490b8aa7a7f353f5fa`. Source readback is the available verification; live browser rendering remains to be checked.
+
+
+## 21. One Take Studio — continuous lyric sheet (5 December 2026)
+
+Updated the 009B Meat Lottery vocal guide to display the complete lyrics as one continuous, readable sheet rather than three separately highlighted and automatically scrolling blocks. Removed the automatic cue-following/scroll behaviour so the singer is not prompted to move between sections. Added understated inline transition hints — **Chorus coming up** and **Final verse coming up** — to signal structural changes without interrupting the performance or requiring interaction.
+
+Committed to `boleary1599-wq/one-take-studio`: `bab2fe81c44fe48c3b6cf1adab4fc8be5fb4995a`. Source re-fetch verified both transition hints are present and the old cue auto-scroll handler is absent. Live browser presentation still needs a hard refresh and visual check.
