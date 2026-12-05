@@ -239,3 +239,8 @@ Layout correction: the first speaker-ID/GRR arrangement still collided in the re
 Updated the 009B Meat Lottery vocal guide to display the complete lyrics as one continuous, readable sheet rather than three separately highlighted and automatically scrolling blocks. Removed the automatic cue-following/scroll behaviour so the singer is not prompted to move between sections. Added understated inline transition hints — **Chorus coming up** and **Final verse coming up** — to signal structural changes without interrupting the performance or requiring interaction.
 
 Committed to `boleary1599-wq/one-take-studio`: `bab2fe81c44fe48c3b6cf1adab4fc8be5fb4995a`. Source re-fetch verified both transition hints are present and the old cue auto-scroll handler is absent. Live browser presentation still needs a hard refresh and visual check.
+
+
+## 22. One Take Studio — microphone state hardening (5 December 2026)
+
+User reported that the Enable microphone control reappeared during the recording workflow. Updated `one-take-studio/009b.html` to check for a live audio track before treating the microphone as connected; handle an audio track ending unexpectedly with a clear reconnect message; keep the microphone connected after finishing a take; and enable another recording only when the stream remains live. Explicit Disable still disconnects the microphone. Source commit: `df812b235ada228724ee1ecd52b9b4f9f8b92f40`. Re-fetched source verified the live-track check, ended-track handler and post-take status. A live browser test is still required; use the cache-busting URL and confirm the control remains Disable microphone after a take.
