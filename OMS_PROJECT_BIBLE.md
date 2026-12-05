@@ -229,3 +229,6 @@ OAuth configuration: Google Drive API enabled and `boleary1599@gmail.com` is now
 ## 20. OMS audio/GRR layout tidy (5 December 2026)
 
 Reworked the crowded Arts/GRR area after visual inspection of Brendan's screenshot. The speaker-diarization doorway label is shortened to **speaker ID**; its chat control remains supplied by the shared working-chat script, and the pyannote documentation link sits beneath it. The GRR cluster has been moved right and given more internal spacing so it no longer collides with the audio-research links. Desktop and narrow-screen overrides are included. Source commit: `b6f9f98550e263885a64382f39c5efefd61d6566`. Source readback and deployment still need checking in a browser; screenshot supplied was 518×248.
+
+
+Layout correction: the first speaker-ID/GRR arrangement still collided in the rendered page. Reworked the final CSS so the speaker-ID doorway and pyannote docs occupy a separate audio area, while the GRR block is independently centred in its own lower/right zone on desktop and its own lower row on mobile. GRR1/GRR2 chat controls remain inline within their respective catalogue labels. Source commit: `76bd20b375a2de2ec5a90a490b8aa7a7f353f5fa`. Source readback is the available verification; live browser rendering remains to be checked.
