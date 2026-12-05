@@ -268,3 +268,7 @@ User directive: every OMS project must have its own authoritative project Bible,
 
 ## 26. Project-door audit — 5 December 2026
 Homepage inspected: 18 destinations (PYPC, coaching, podlessons, Maudecast, Fallout, REED, Zazz, art, music, speaker ID, writing, comics, CBIM, number fluency, MAP Lite, SEO, CA$H, Brax). Three currently expose Bible links (Zazz, Brax, music hub); coaching, art, Fallout and Maudecast have identified existing Bible routes in Master Bible Index but not linked from their doors. CBIM and number-fluency subpages contain only back navigation as anchor links; no Bible anchor. Remaining 11 destinations require authoritative Bible discovery or creation after checking for existing documents. PYPC, coaching, writing and MAP Lite have placeholder doors. No new duplicate Bibles created. Next 26A: verify and link four identified existing Bibles, then resolve remaining eleven. Live browser checks outstanding.
+
+
+## 26A — Four Bible gateways linked
+5 December 2026: coaching, art, fallout and maudecast hub pages created and exact content read back. Homepage links to all four verified. Existing working destinations retained except coaching which was already a placeholder. Maudecast editorial and continuity Bibles linked. Seven of eighteen destinations now expose Bible routes. Eleven remain to resolve. Target Bible URLs sourced from Master Bible Index; individual target availability and live deployment not tested in this pass.
