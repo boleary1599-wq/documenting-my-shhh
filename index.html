@@ -50,6 +50,21 @@
 .cash{top:60%;left:12%}@media(max-width:600px){.cash{top:56%;left:12%}}
 .patreon-launch{display:block;margin:0 auto 8px;background:none;border:0;color:#aaa;font:12px monospace;cursor:pointer}.patreon-launch:hover{color:white;text-decoration:underline}
 .brax{top:48%;left:48%}@media(max-width:600px){.brax{top:39%;left:12%}}
+
+/* Audio and label constellations: clear separation, consistent rhythm. */
+.grr-cluster{top:74%;left:82%;min-width:190px}
+.grr-pages{gap:22px;margin:8px 0}
+.grr-pages .chat-pair{gap:5px}
+.grr-cardboard{margin-top:4px}
+.diarization{top:75%;left:48%;font-size:19px}
+.diarization-docs{top:82%;left:48%;font-size:12px}
+.diarization+.working-chat{font-size:12px}
+@media(max-width:600px){
+  .grr-cluster{top:86%;left:76%;min-width:0}
+  .grr-pages{gap:16px;margin:7px 0}
+  .diarization{top:75%;left:39%;font-size:17px}
+  .diarization-docs{top:82%;left:39%;font-size:11px}
+}
 </style></head><body>
 <header class="oms-motto" aria-label="Inspirational quotes"><p>“You will get to it.”</p><blockquote>“Don't be afraid of anyone. Get a really good bullshit detector. And be really, really tender.”<cite>— Laurie Anderson &amp; Lou Reed</cite></blockquote><button class="patreon-launch" type="button" onclick="navigator.clipboard.writeText('chrome-extension://infppggnoaenmfagbfknfkancpbljcca/execute.html#/GxM-8ZhBp1SG_G735FIil').then(()=>{this.textContent='Patreon link copied — paste into Chrome address bar'}).catch(()=>prompt('Copy Patreon launch URL','chrome-extension://infppggnoaenmfagbfknfkancpbljcca/execute.html#/GxM-8ZhBp1SG_G735FIil'))">Patreon automation ↗ copy launch link</button></header>
 <section id="oms-desk" aria-label="Management" style="max-width:760px;margin:8px auto;padding:8px 16px;text-align:center"><nav id="oms-tabs" aria-label="Task categories"></nav><div id="oms-panel" hidden style="text-align:left;padding:12px 0"><form id="oms-add" style="display:flex;gap:8px"><input id="oms-task" required placeholder="Add an item" aria-label="New task" style="flex:1;min-width:0"><button>Add</button></form><ul id="oms-items" style="list-style:none;padding:0"></ul><small>Saved in this browser only.</small></div></section>
@@ -72,7 +87,7 @@
 <span class="arts-label" aria-label="Art, writing, music and comics projects">arts</span>
 <a class="door art" href="https://boleary1599-wq.github.io/oleary1599-art/" aria-label="OLEARY1599 ART">art</a>
 <a class="door music" href="https://boleary1599-wq.github.io/one-take-studio/009b.html?v=drive1" aria-label="Music making and One Take Studio">music</a>
-<a class="door diarization" href="https://huggingface.co/pyannote/speaker-diarization-community-1" aria-label="Speaker diarization model on Hugging Face">diarization</a>
+<a class="door diarization" href="https://huggingface.co/pyannote/speaker-diarization-community-1" aria-label="Speaker diarization model on Hugging Face">speaker ID</a>
 <a class="diarization-docs" href="https://github.com/pyannote/pyannote-audio" target="_blank" rel="noopener noreferrer" aria-label="pyannote audio documentation and source">pyannote docs ↗</a>
 <a class="door writing" href="#" aria-label="Writing, coming soon">writing</a>
 <a class="door comics" href="https://boleary1599-wq.github.io/great-british-boys-comic-archive/" aria-label="Great British Boys Comic Archive">comics</a>
