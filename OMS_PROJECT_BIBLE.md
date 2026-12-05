@@ -260,3 +260,7 @@ Outstanding and not to be represented as complete:
 
 ## 24. OMS music hub — 5 December 2026
 Music door now links to music.html, providing current 009C studio, Music Making Project Bible and previous 009B studio. Homepage and hub source re-fetched and verified. Live Pages deployment and 009C audio/recording tests outstanding. Music Making Bible is Markdown; native Docs batch update failed, so its 009C checkpoint still needs a Drive raw-file update.
+
+
+## 25. Mandatory project Bible architecture — 5 December 2026
+User directive: every OMS project must have its own authoritative project Bible, accessible from its OMS project hub alongside the working project. The Bible is the starting point for every continuation: read it, resume latest checkpoint, execute, verify, update before finishing. Reuse existing Bibles; do not create competing copies. Each Bible must contain purpose, constraints, links, decisions, verified progress, unresolved blockers and next checkpoint. New projects require a Bible before substantive work. Audit all existing OMS doors and repair missing Bible links; audit remains outstanding.
