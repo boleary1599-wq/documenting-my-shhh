@@ -180,3 +180,25 @@ Added a **diarization** doorway beside Music in the Arts constellation. The door
 Desktop/mobile positioning added near Music without moving existing Arts doorways. Source commit: `48a0ecf458a79622249e59c3e265c326ba2a9ad6`. Post-commit GitHub readback verified the model link, docs link, responsive CSS and existing shared working-chat injection selector. Live GitHub Pages deployment and visual/browser click testing remain outstanding.
 
 Current technical progress: Hugging Face token authentication succeeded; isolated Python 3.12 / pyannote.audio 4.2 environment is installed. Community-1 model download/initialisation and first audio test remain outstanding. Keep credentials private; never place tokens in OMS source or public links.
+
+
+## 18. Music making — One Take Studio and direct Drive recording (5 December 2026)
+
+The Arts constellation's **music** doorway now opens the One Take Studio recording page for the current project, **009B — Meat Lottery**:
+https://boleary1599-wq.github.io/one-take-studio/009b.html?v=drive1
+
+Project state at this checkpoint:
+- Original song, not a remix of Primitive Engine.
+- Revised direction: literal working-men's-club meat raffle; less frantic punk, more sleazy/hypnotic garage-rock swagger.
+- Backing prototype: 105 BPM, approximately 27 seconds; quieter/darker guitar and more prominent bass. Instruments remain synthesized.
+- Recording page deployed in the One Take Studio GitHub Pages repository with the backing and timed lyrics embedded.
+- The previous Save implementation downloaded recordings to Downloads. This is explicitly unacceptable; the required workflow is recording → authenticated direct upload to Google Drive → verified saved file.
+- Google OAuth client created in the Google Cloud project **how-lift-am-i**. Google Drive API is enabled. Client ID is configured in the studio's browser code; no client secret is required or stored in OMS.
+- OAuth consent screen is configured for testing. Outstanding user action: add the user's Gmail address under **Google Auth Platform → Audience → Test users**.
+- Direct Drive upload has NOT yet passed a live authentication/upload test. Do not record a proper take until a five-second test recording is confirmed in Drive by successful upload and non-zero file size, with no local Downloads file.
+- Initial upload destination may be My Drive root rather than a dedicated Music Making folder; folder routing can be improved after the core upload path is proven.
+- The Music Making project Bible still needs its own authoritative checkpoint update; this OMS entry is an orientation record, not a replacement.
+
+Acceptance test: authenticate in the deployed studio, record five seconds, save to Drive, verify the created Drive file and size, and confirm no local download. Only then declare the recording workflow ready.
+
+OMS source change: 2d3a0d4ad4a59fc3fd4e12f583eff2583e228acd (index.html). Live GitHub Pages deployment and visual/click testing remain outstanding.
