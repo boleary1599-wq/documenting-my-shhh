@@ -256,3 +256,7 @@ Outstanding and not to be represented as complete:
 - Vocal timing: no user vocal take has been received or found in Drive. No timing correction, phrase alignment, pitch correction or comping has yet been performed. These require the actual raw vocal file. Once received, preserve raw and create a separate edited copy; detect phrase onsets against the backing, align phrase-level timing with stretch/compress and crossfades, then audition and verify intelligibility/artifacts.
 - Vocal level: the new gain/compression path is code-verified only; it still needs a five-second test recording and playback-level check. Adjust gain to avoid clipping.
 - Direct Drive upload: must still be tested end-to-end; do not tell user to record a full take until backing duration, capture level, microphone behaviour and upload are verified.
+
+
+## 24. OMS music hub — 5 December 2026
+Music door now links to music.html, providing current 009C studio, Music Making Project Bible and previous 009B studio. Homepage and hub source re-fetched and verified. Live Pages deployment and 009C audio/recording tests outstanding. Music Making Bible is Markdown; native Docs batch update failed, so its 009C checkpoint still needs a Drive raw-file update.
