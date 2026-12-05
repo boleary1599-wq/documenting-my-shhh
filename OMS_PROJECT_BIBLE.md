@@ -149,3 +149,17 @@ User approved NOW, INBOX, WAITING and QUICK WINS above the constellation. Implem
 
 ## 14. Brax — 3 December 2026
 Added independent brax doorway to the Brax Bible, with desktop/mobile positioning and existing generic working-chat control. Exact index source readback passed; live rendering pending. No private chat URL published. Hourly Gmail response alerts active in ChatGPT.
+
+## 15. 2027 — The Year of the Audience (5 December 2026)
+
+User-approved portfolio direction: retain creative ambition while prioritising finished work reaching genuine audiences. Targets by 31 December 2027:
+
+| Flagship | Target | December launchpad |
+|---|---|---|
+| Miserable Fortune Press | 100 book sales | Independent reviewer outreach |
+| F.A.L.L.O.U.T. | 1,000 monthly website visitors | Quality audits and visitor analytics |
+| How Lift Am I? | 100 genuine external users | Reliable melody detection |
+| PROCESS | Completed, researched manuscript | Source-led writing |
+| Maudecast | One substantial external creative collaboration | Showreel and existing industry contacts |
+
+All baselines remain unverified; do not substitute zero for unknown. Track sales, monthly unique visitors, distinct external users, manuscript completion and actual collaboration separately from activity counts. No unnecessary subscriptions or invented success metrics. Proposed monthly review cadence; preserve independent project Bibles and existing constellation layout. Next: establish dated, evidenced baselines from authoritative sources. No website changes or expenditure authorised by this checkpoint.
