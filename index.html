@@ -22,6 +22,10 @@
 .art{top:72%;left:15%}.music{top:72%;left:48%}.writing{top:87%;left:17%}.comics{top:87%;left:51%}
 .arts-label{position:absolute;top:79%;left:33%;color:#aaa;font-size:18.83px;letter-spacing:.06em;padding:8px;line-height:2;transform:translate(-8px,-8px);pointer-events:none;z-index:1}
 @media(max-width:600px){.art{top:70%;left:9%}.music{top:70%;left:53%}.writing{top:86%;left:10%}.comics{top:86%;left:56%}.arts-label{top:78%;left:33%;font-size:17.33px}}
+/* Audio research doorway beside Music. */
+.diarization{top:76%;left:59%}.diarization-docs{position:absolute;top:80%;left:59%;z-index:2;font:11px monospace;color:#aaa;text-decoration:none;padding:4px;text-shadow:0 0 6px #000}
+.diarization-docs:hover,.diarization-docs:focus-visible{color:#fff;text-decoration:underline}
+@media(max-width:600px){.diarization{top:76%;left:52%}.diarization-docs{top:80%;left:52%}}
 
 /* Three distinct constellation regions: education upper left, podcasts upper right, arts lower left. ZAZZ remains independent. */
 .pypc{top:16%;left:8%}.number-fluency{top:22%;left:28%}.cbim{top:36%;left:9%}.coaching{top:37%;left:36%}.podlessons{top:48%;left:18%}.ed-label{top:31%;left:21%}
@@ -68,6 +72,8 @@
 <span class="arts-label" aria-label="Art, writing, music and comics projects">arts</span>
 <a class="door art" href="https://boleary1599-wq.github.io/oleary1599-art/" aria-label="OLEARY1599 ART">art</a>
 <a class="door music" href="#" aria-label="Music, coming soon">music</a>
+<a class="door diarization" href="https://huggingface.co/pyannote/speaker-diarization-community-1" aria-label="Speaker diarization model on Hugging Face">diarization</a>
+<a class="diarization-docs" href="https://github.com/pyannote/pyannote-audio" target="_blank" rel="noopener noreferrer" aria-label="pyannote audio documentation and source">pyannote docs ↗</a>
 <a class="door writing" href="#" aria-label="Writing, coming soon">writing</a>
 <a class="door comics" href="https://boleary1599-wq.github.io/great-british-boys-comic-archive/" aria-label="Great British Boys Comic Archive">comics</a>
 <span class="space-duck" role="img" aria-label="Little duck">🦆</span>
