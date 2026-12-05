@@ -202,3 +202,8 @@ Project state at this checkpoint:
 Acceptance test: authenticate in the deployed studio, record five seconds, save to Drive, verify the created Drive file and size, and confirm no local download. Only then declare the recording workflow ready.
 
 OMS source change: 2d3a0d4ad4a59fc3fd4e12f583eff2583e228acd (index.html). Live GitHub Pages deployment and visual/click testing remain outstanding.
+
+
+## 19. Diarization working chat connection (5 December 2026)
+
+Connected the OMS **diarization** doorway to Brendan's supplied private ChatGPT conversation URL: https://chatgpt.com/c/6b1401dd-3ac4-83ee-af3d-24f32bae84be . Implemented as a code-level default in the existing working-chat injection, following the established Number Fluency pattern. This makes the chat control display **chat ↗** and open the conversation without relying on browser-local setup. The URL was explicitly supplied by Brendan for this purpose. Source commit: `7a3cfb62e29db1fd0bf0abbaf705eacfe837baaf`. Live deployment/click-through still needs browser verification.
