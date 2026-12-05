@@ -224,3 +224,8 @@ New behaviour:
 Implementation committed to the One Take Studio repository: `19db4618fb767e6e8407a6ca79ab07f650174619`. A subsequent source inspection verified the updated handler and the stop-event behaviour. The live deployed page has not yet been browser-tested after this commit; hard-refresh the studio before relying on the new behaviour.
 
 OAuth configuration: Google Drive API enabled and `boleary1599@gmail.com` is now listed as a test user. The direct Drive upload itself still requires a live five-second recording/upload test. The exposed OAuth client secret from the earlier screenshot must be regenerated; the browser app should use only the public Client ID and the OAuth access-token flow.
+
+
+## 20. OMS audio/GRR layout tidy (5 December 2026)
+
+Reworked the crowded Arts/GRR area after visual inspection of Brendan's screenshot. The speaker-diarization doorway label is shortened to **speaker ID**; its chat control remains supplied by the shared working-chat script, and the pyannote documentation link sits beneath it. The GRR cluster has been moved right and given more internal spacing so it no longer collides with the audio-research links. Desktop and narrow-screen overrides are included. Source commit: `b6f9f98550e263885a64382f39c5efefd61d6566`. Source readback and deployment still need checking in a browser; screenshot supplied was 518×248.
