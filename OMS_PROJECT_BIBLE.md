@@ -207,3 +207,20 @@ OMS source change: 2d3a0d4ad4a59fc3fd4e12f583eff2583e228acd (index.html). Live G
 ## 19. Diarization working chat connection (5 December 2026)
 
 Connected the OMS **diarization** doorway to Brendan's supplied private ChatGPT conversation URL: https://chatgpt.com/c/6b1401dd-3ac4-83ee-af3d-24f32bae84be . Implemented as a code-level default in the existing working-chat injection, following the established Number Fluency pattern. This makes the chat control display **chat ↗** and open the conversation without relying on browser-local setup. The URL was explicitly supplied by Brendan for this purpose. Source commit: `7a3cfb62e29db1fd0bf0abbaf705eacfe837baaf`. Live deployment/click-through still needs browser verification.
+
+
+## 20. One Take Studio — persistent microphone between takes (5 December 2026)
+
+Updated `one-take-studio/009b.html` so the microphone no longer disconnects automatically after every recording. Previously, the recorder's stop handler called `stopMic()`, closing the media stream and audio analyser; this forced the user to click Enable / test microphone for every take.
+
+New behaviour:
+- Enable microphone once; the stream and live input meter remain active after each take.
+- The control changes to **Disable microphone** while connected.
+- Disable microphone explicitly to stop all tracks, close the analyser context and return the control to Enable microphone.
+- After finishing a take, the Save to Google Drive workflow remains available and the user can record another take without requesting microphone access again.
+- Cancelling count-in and ordinary recording completion no longer disconnect the microphone.
+- Browser permission is still subject to Chrome's site permission and the normal browser lifecycle; closing/reloading the page may require reconnecting.
+
+Implementation committed to the One Take Studio repository: `19db4618fb767e6e8407a6ca79ab07f650174619`. A subsequent source inspection verified the updated handler and the stop-event behaviour. The live deployed page has not yet been browser-tested after this commit; hard-refresh the studio before relying on the new behaviour.
+
+OAuth configuration: Google Drive API enabled and `boleary1599@gmail.com` is now listed as a test user. The direct Drive upload itself still requires a live five-second recording/upload test. The exposed OAuth client secret from the earlier screenshot must be regenerated; the browser app should use only the public Client ID and the OAuth access-token flow.
