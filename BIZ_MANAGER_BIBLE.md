@@ -1,0 +1,3 @@
+# BIZ MANAGER — Project Bible
+
+7 December 2026. Purpose: consolidate project correspondence in OMS without publishing private email. Gateway biz-manager.html links authenticated Gmail searches for eight projects. No email bodies, contact records, tokens or personal status data committed. HOW LIFT label verified on two sent enquiries. Other project queries are provisional; unread/starred are not workflow status. Existing monitoring tasks remain separate. Next: verify labels and build private status register with awaiting reply, action required, follow-up due, resolved; verify live Pages rendering. No automatic sending.
