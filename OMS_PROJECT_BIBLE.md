@@ -280,3 +280,6 @@ Homepage inspected: 18 destinations (PYPC, coaching, podlessons, Maudecast, Fall
 
 ## 27. BIZ MANAGER — 7 December 2026
 Created biz-manager.html and linked from homepage governance navigation. Dedicated BIZ_MANAGER_BIBLE.md created and all three files read back. Eight project Gmail search gateways; no private mail contents stored. Live deployment, query accuracy and private status register outstanding.
+
+## Robert Pollard Archive — 10 December 2026
+Added to OMS Writing hub with archive and Project Bible links. Three release essays banked; BOB ’88 draft awaits full GLCF audit. Annual retrospectives and sequential Suitcase 1 pseudonyms approved. Live deployment pending verification.
