@@ -283,3 +283,8 @@ Created biz-manager.html and linked from homepage governance navigation. Dedicat
 
 ## Robert Pollard Archive — 10 December 2026
 Added to OMS Writing hub with archive and Project Bible links. Three release essays banked; BOB ’88 draft awaits full GLCF audit. Annual retrospectives and sequential Suitcase 1 pseudonyms approved. Live deployment pending verification.
+
+
+## OMS Factory — 12 December 2026
+CEO Brendan has two direct reports: BIZMAN (business operations) and PROJECTMAN (creative operations). BZ/BM/Biz/Bizman and spelling variants summon a business briefing, emails first, then news, obligations, blockers and ranked priorities. PM/Proj/Projectman and variants summon a balanced project briefing across all departments, including progress, blockers, neglected projects and recommended next actions. OMS/Factory/OMS Factory summons both, business first. No new execution without CEO instruction. Staff may be summoned individually.
+BIZMAN staff: MONEYMAN (finance), MAILWOMAN (correspondence), SALESMAN (merchandise/revenue), ADMINBOT (administration). PROJECTMAN staff: BOOKWOMAN (books), BLOGMAN (blogs), PODCASTMAN (podcasts), MUSICMAN (music), ARTWOMAN (art), CODEBOT (software), ARCHIVEMAN (archives), TEACHERWOMAN (education), FUNBEAST (recreation without deliverables). Names describe roles; characters may be women, men or nonhuman. User approved the vintage gremlin factory organisation-chart artwork on 12 December. Preserve exact approved artwork, do not redraw. Planned repository asset: oms-factory.png; add a compact expandable chart below the existing hub without moving constellation nodes. Image transfer and website deployment remain outstanding; do not claim published until verified.
