@@ -1,0 +1,48 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>OID · OMS Investment Dashboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3e9;color:#182f29;font:16px system-ui}main{max-width:1050px;margin:auto;padding:4vw}nav,header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,small,label,b{font: bold 12px monospace;letter-spacing:.06em}nav{border-bottom:2px solid;padding-bottom:16px}a{color:inherit}h1{font:900 76px/.95 Georgia;letter-spacing:-5px;margin:26px 0 5px}h2{font: bold 24px Georgia;margin:12px 0}p{line-height:1.5;margin:10px 0 20px}button,.file{cursor:pointer;background:#193c33;color:white;border:0;border-radius:6px;padding:12px;font:bold 14px system-ui}button:hover,.file:hover{background:#346751}input,select{font:16px system-ui;padding:10px;display:block;width:100%;margin-top:6px;border:1px solid #abb5aa;border-radius:5px;color:inherit;background:white}section,article{padding:20px;background:#fffef9;border:1px solid #d8d9ca;border-radius:12px;margin:16px 0}.grid,form{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;align-items:end}.hero{background:#153c32;color:#fffef9;padding:26px}.hero strong{display:block;font: bold clamp(22px,4vw,38px) Georgia;margin:8px 0 20px;color:#d7f797}.bar{height:14px;border-radius:8px;overflow:hidden;display:flex;background:#48675c}.bar i{display:block}#legend{margin-top:14px;font:14px monospace;line-height:2}summary{cursor:pointer;font-weight:bold;overflow-wrap:anywhere}article{margin:8px 0;padding:15px}article form{margin-top:15px}.warn{background:#994329}#month{width:auto}footer{margin-top:28px;border-top:1px solid;padding-top:16px}#result{font-weight:bold} @media(max-width:620px){form,.grid{grid-template-columns:1fr 1fr}.grid div:first-child,form label:first-child{grid-column:1/-1}section,.hero{padding:16px}h1{font-size:60px}article form{grid-template-columns:1fr}}
+</style>
+<main><nav><a href="./">← OMS INDUSTRIES</a><span>MONEYMAN / PRACTICE ONLY</span></nav>
+<header><div><h1>OID<span style="color:#d86639">.</span></h1><h2>OMS Investment Dashboard</h2></div><label>MONTH IN JAPAN<input type=month id=month required></label></header>
+<section class=hero><div class=grid><div><small>MONTHLY BUDGET</small><strong>¥5,000</strong></div><div><small>ASSIGNED</small><strong id=used></strong></div><div><small>LEFT TO ALLOCATE</small><strong id=left></strong></div></div><div class=bar id=bar></div><div id=legend></div></section>
+<section><h2>Try a position</h2><p>Suggested monthly split · ¥3,000 cash, ¥1,000 diversified fund, ¥1,000 individual picks. Shares and funds can lose value.</p><form id=add><label>NAME OR TICKER<input name=asset required maxlength=65 placeholder="e.g. Sony"></label><label>CATEGORY<select name=kind><option>Cash</option><option>Fund</option><option>Pick</option></select></label><label>STARTING ¥<input name=cost type=number min=1 max=5000 required></label><label>WHY THIS ONE?<input name=note maxlength=200 placeholder="Optional"></label><button>Add practice position</button></form></section>
+<section><div class=grid><div><small>ALL MONTHS · VALUE</small><strong id=total></strong></div><div><small>CONTRIBUTED</small><strong id=paid></strong></div><div><small>GAIN / LOSS</small><strong id=gain></strong></div></div><p id=result></p><small>MANUAL COMPARISON</small><p>For each fund or pick, enter what the same starting amount would be worth today in a global index fund in yen, bought on the same date. Cash is excluded. Use the same valuation date throughout.</p></section>
+<h2 id=title></h2><p>Open a position to update its value. No live prices or real trades.</p><div id=list></div>
+<footer><div class=row><button id=save>Download backup</button><label class=file>Restore backup<input type=file accept=".json" id=restore style="display:none"></label></div><p>Saved in this browser only. Clearing site data removes entries. Back up before changing devices.</p></footer></main>
+<script>
+const $=id=>document.getElementById(id),key='oms.oid.v1',yen=n=>'¥'+n.toLocaleString('en-US'),kinds=['Cash','Fund','Pick'],colors=['#d7f797','#8ccdef','#ff996e'],sum=(a,k)=>a.reduce((s,x)=>s+x[k],0)
+let data=[]
+$('month').value=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit'}).format(new Date())
+function valid(a){
+let totals={}
+return Array.isArray(a)&&a.every(x=>x&&typeof x.asset==='string'&&x.asset.trim()&&typeof x.note==='string'&&kinds.includes(x.kind)&&/^\d{4}-(0[1-9]|1[012])$/.test(x.month)&&[x.cost,x.value,x.bench??0].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=1e10)&&x.cost>0&&(totals[x.month]=(totals[x.month]||0)+x.cost)<=5000)}
+function commit(a){
+if(!valid(a)){alert('Check your entries. Monthly contributions cannot exceed ¥5,000.');return false}
+try{localStorage.setItem(key,JSON.stringify(a))}catch{alert('Browser storage unavailable. Changes were not saved.');return false}
+data=a;render();return true}
+function render(){
+let m=$('month').value,rows=data.filter(x=>x.month===m),spent=sum(rows,'cost'),v=sum(data,'value'),c=sum(data,'cost')
+$('used').textContent=yen(spent);$('left').textContent=yen(5000-spent)
+$('bar').replaceChildren();$('legend').replaceChildren()
+kinds.forEach((k,i)=>{let n=sum(rows.filter(x=>x.kind===k),'cost'),b=document.createElement('i'),l=document.createElement('span');b.style.width=n/50+'%';b.style.background=l.style.color=colors[i];l.textContent=k+' '+yen(n)+'  ·  ';$('bar').append(b);$('legend').append(l)})
+$('total').textContent=yen(v);$('paid').textContent=yen(c);$('gain').textContent=yen(v-c)+(c?' ('+((v-c)*100/c).toFixed(2)+'%)':'')
+let assets=data.filter(x=>x.kind!=='Cash'),matched=assets.filter(x=>x.bench!=null),diff=sum(matched,'value')-sum(matched,'bench')
+$('result').textContent='Global benchmark · '+matched.length+'/'+assets.length+' positions compared'+(matched.length?' · '+yen(Math.abs(diff))+(diff<0?' behind':' ahead'):'')
+$('title').textContent='Positions · '+m
+$('list').textContent=rows.length?'':'No practice positions this month.'
+rows.forEach(x=>{
+let a=document.createElement('article')
+a.innerHTML='<details><summary></summary><p></p><form><label>CURRENT VALUE ¥<input name="worth" type=number required min=0></label>'+(x.kind==='Cash'?'':'<label>BENCHMARK VALUE ¥<input name="indexValue" type=number min=0></label>')+'<button>Save values</button><button type=button class=warn>Remove</button></form></details>'
+a.querySelector('summary').textContent=x.asset+' · '+x.kind+' · '+yen(x.cost)+' → '+yen(x.value)
+a.querySelector('p').textContent=x.note
+let f=a.querySelector('form');f.worth.value=x.value;if(f.indexValue)f.indexValue.value=x.bench??''
+f.onsubmit=e=>{e.preventDefault();commit(data.map(y=>y===x?{...x,value:+f.worth.value,bench:f.indexValue?.value?+f.indexValue.value:null}:y))}
+a.querySelector('.warn').onclick=()=>{if(confirm('Remove this practice entry?'))commit(data.filter(y=>y!==x))}
+$('list').append(a)})}
+$('month').onchange=render
+$('add').onsubmit=e=>{e.preventDefault();let f=e.target,o=Object.fromEntries(new FormData(f));if(commit([...data,{...o,month:$('month').value,cost:+o.cost,value:+o.cost,bench:null}]))f.reset()}
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.download='OID-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('restore').onchange=async e=>{try{let a=JSON.parse(await e.target.files[0].text());if(!valid(a))throw Error();if(confirm('Replace all practice entries with this backup?'))commit(a)}catch{alert('Invalid backup')}e.target.value=''}
+try{let a=JSON.parse(localStorage.getItem(key)||'[]');if(!valid(a))throw Error();data=a}catch{alert('Cannot read local data. Restore a backup before adding entries.')}
+render()
+</script></html>
