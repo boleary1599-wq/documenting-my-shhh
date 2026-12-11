@@ -291,3 +291,6 @@ BIZMAN staff: MONEYMAN (finance), MAILWOMAN (correspondence), SALESMAN (merchand
 
 ### OMS Industries — approved visual revision
 12 December 2026: CEO approved the original-character retro comic factory infographic, superseding the Gremlins-themed artwork. Use the exact new artwork, with humans, robots and Funbeast. OMS Industries is an additional alias for the combined BIZMAN then PROJECTMAN briefing. Preserve the existing constellation. Binary artwork upload and homepage integration remain pending until verified.
+
+### OID — OMS Investment Dashboard · 12 December 2026
+MONEYMAN. oid.html linked beside Biz Manager. ¥5,000 monthly practice cap, flexible cash/fund/pick allocation, manual yen valuations and matched benchmark comparisons. Browser localStorage and JSON backup only. Never commit portfolio data. No brokerage, trading or live feeds. Tested 390 and 1200px, cap, persistence, return and benchmark. Source readback verified. Broker selection remains open.
