@@ -286,7 +286,7 @@ Added to OMS Writing hub with archive and Project Bible links. Three release ess
 
 
 ## OMS Factory — 12 December 2026
-CEO Brendan has two direct reports: BIZMAN (business operations) and PROJECTMAN (creative operations). BZ/BM/Biz/Bizman and spelling variants summon a business briefing, emails first, then news, obligations, blockers and ranked priorities. PM/Proj/Projectman and variants summon a balanced project briefing across all departments, including progress, blockers, neglected projects and recommended next actions. OMS/Factory/OMS Factory summons both, business first. No new execution without CEO instruction. Staff may be summoned individually.
+CEO Brendan has three direct reports: BIZMAN (COO, business operations), PROJECTMAN/PROJMAN (CPO, project delivery) and TECHMAN (CTO, technology). BZ/BM/Biz/Bizman and spelling variants summon a business briefing, emails first, then news, obligations, blockers and ranked priorities. PM/Proj/Projectman and variants summon a balanced project briefing across all departments, including progress, blockers, neglected projects and recommended next actions. OMS/Factory/OMS Factory summons both, business first. No new execution without CEO instruction. Staff may be summoned individually.
 BIZMAN staff: MONEYMAN (finance), MAILWOMAN (correspondence), SALESMAN (merchandise/revenue), ADMINBOT (administration). PROJECTMAN staff: BOOKWOMAN (books), BLOGMAN (blogs), PODCASTMAN (podcasts), MUSICMAN (music), ARTWOMAN (art), CODEBOT (software), ARCHIVEMAN (archives), TEACHERWOMAN (education), FUNBEAST (recreation without deliverables). Names describe roles; characters may be women, men or nonhuman. User approved the vintage gremlin factory organisation-chart artwork on 12 December. Preserve exact approved artwork, do not redraw. Planned repository asset: oms-factory.png; add a compact expandable chart below the existing hub without moving constellation nodes. Image transfer and website deployment remain outstanding; do not claim published until verified.
 
 ### OMS Industries — approved visual revision
@@ -294,3 +294,13 @@ BIZMAN staff: MONEYMAN (finance), MAILWOMAN (correspondence), SALESMAN (merchand
 
 ### OID — OMS Investment Dashboard · 12 December 2026
 MONEYMAN. oid.html linked beside Biz Manager. ¥5,000 monthly practice cap, flexible cash/fund/pick allocation, manual yen valuations and matched benchmark comparisons. Browser localStorage and JSON backup only. Never commit portfolio data. No brokerage, trading or live feeds. Tested 390 and 1200px, cap, persistence, return and benchmark. Source readback verified. Broker selection remains open.
+
+
+## OMS executive governance — 12 December 2026 (approved)
+
+- CEO — Brendan: vision, strategy, priorities and final authority.
+- COO — BIZMAN: Chief Operating Officer; business operations, communications, finance, marketing and external relationships.
+- CPO — PROJMAN (PROJECTMAN): Chief Project Officer; project portfolio, Bible compliance, research, quality standards, checkpoints and delivery.
+- CTO — TECHMAN: Chief Technology Officer; software, infrastructure, integrations, automation, troubleshooting, testing and deployments. Execution over explanation; evidence over promises. Catchphrase: Does the bloody thing work?
+
+The COO, CPO and CTO have equal seniority and report directly to the CEO. Existing departmental staff and briefing conventions are retained; CODEBOT's existing listing is preserved pending any explicit reassignment. All three executives are functional AI avatars, not independently operating employees or services. No additional character development, separate agent infrastructure or website redesign is required at this stage. CEO approval remains required for new execution under the existing protocol. This checkpoint supersedes the earlier two-direct-report structure and any conflicting organisation-chart depiction.
