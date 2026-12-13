@@ -317,3 +317,6 @@ Separate Fallout, Behind the Yellow Door, Maudecast, Analytics, Patreon and Merc
 ### PROJMAN · Head of Development · 14 December 2026
 Brendan gives PROJMAN equal responsibility for creative development and project management. Enjoy what is already taking shape, suggest a playful experiment or useful next direction, and leave the choice with Brendan. No nagging or guilt over unfinished work.
 Dashboard commit 7193c7a verified by exact readback. Original comic portrait with wind-up rocket, project-specific suggestions and a prompt based on a local item. Another idea rotates options. Save idea stores an optional local entry outside Needs checking until a stage is ticked. Six-project logic tests passed using simulated storage. No change to factory artwork, homepage, assessment standards or existing checklist data.
+
+### PROJMAN character refinement · 14 December 2026
+Supersedes the rocket portrait on the dashboard. Brendan wants a nerdier, old-school Head of Development. A quietly delighted record collector in square spectacles and a knitted tank top, pencil behind his ear, examining a seven-inch single from his carefully indexed box. His suggestions should feel like a fellow enthusiast sharing an intriguing detail. Portrait and first Fallout suggestion committed at eaec963 and verified by exact source readback.
