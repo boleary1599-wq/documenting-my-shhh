@@ -308,3 +308,8 @@ The COO, CPO and CTO have equal seniority and report directly to the CEO. Existi
 
 ## 14 December 2026 — Miniature Stargates and GRR
 User approved miniature circular Stargate icons on project entrances. CSS-only metallic rings with blue centres; existing constellation coordinates and chat logic retained. GRR is one label; GRR1 and GRR2 are source accounts, not separate eras or labels. GRR main entrance temporarily links to its Project Bible; both Bandcamp links retained as provenance. Source commit 9cab50cda7f9446bf1f9a1b49e2b0fe8fb1799f6; exact source readback passed. Live deployment, mobile collisions and click testing pending. No new private chat URL or expenditure. Next verify live rendering and replace temporary GRR destination once shop exists.
+
+
+### PROJMAN production dashboard · 14 December 2026
+[PROJMAN](https://boleary1599-wq.github.io/documenting-my-shhh/projman.html) added at 509a103, governance link 4ebc982. Both files read back exactly. Live homepage click, six project views, EP63 GitHub history, Analytics Needs checking filter and temporary next-action edit across reload passed. Original wording restored. Narrow browser reported 400px with no horizontal overflow on Patreon and Fallout. Backup round trip untested.
+Separate Fallout, Behind the Yellow Door, Maudecast, Analytics, Patreon and Merchandise lists. Initial 14 Dec checkpoints. Browser-local edits, manual export/restore. GitHub recent file activity assists comparison only. Bibles remain authoritative. No automatic Bible sync, certification or cross-device updates. Next test backup restore in an isolated browser.
