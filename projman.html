@@ -1,0 +1,71 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PROJMAN · OMS</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1100px;padding:4vw;background:#090b10;color:#eee;font:15px/1.5 system-ui;color-scheme:dark}header,footer,nav,.checks{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}a,small,button,summary{color:#a9c9ff;font:14px monospace}a{text-underline-offset:4px}h1{font-size:clamp(30px,5vw,54px);letter-spacing:-.05em;margin:26px 0 10px}button,nav a,input,textarea,label{border:1px solid #383f4e;background:#131721;border-radius:6px;padding:10px;color:inherit;font-size:14px}nav a{text-decoration:none}button,summary,label{cursor:pointer}button:hover,nav a:hover,[aria-current=true],label:has(:checked){background:#b5f7d3;color:#092b21}article{border-top:1px solid #444b5b;margin:22px 0;padding:18px 0}h2{margin:0 0 6px;font-size:21px}p{color:#c2cad7}textarea,input[type=text]{width:100%;font:inherit;margin:6px 0 12px}input[type=checkbox]{accent-color:#156849}summary{margin:15px 0}footer{margin-top:30px}small{display:block;margin:10px 0}#feed{white-space:pre-line}label{padding:7px}form{margin-top:15px}strong{color:#ffd48a}
+</style>
+<header><a href="index.html">← OMS</a><small>✦ PROJMAN / PRODUCTION</small><a href="OMS_PROJECT_BIBLE.md">OMS Bible</a></header>
+<nav id=tabs></nav><h1 id=head></h1><div id=links></div>
+<details><summary>GitHub activity · compare with checklist</summary><p id=feed></p></details>
+<header><select id=filter style="font:inherit;padding:9px" aria-label="Filter work"></select><button id=add>+ New item</button></header>
+<form hidden><input type=text required placeholder="Work item" aria-label="Work item"><button>Add to project</button></form>
+<small id=save></small><main></main>
+<footer><button id=backup>Export backup</button><button id=restore>Restore backup</button><input hidden type=file accept=".json" id=file><a href="https://docs.google.com/document/d/10-jtGJl1bnB9GyIvDh21d_rUGI1WT_nrI3MxAlSrozU/edit">GLC FALL framework</a></footer>
+<p>Edits stay in this browser. Export before switching devices. Tick only confirmed stages. Leave irrelevant stages blank. Verification applies to the named item alone.</p>
+<script>
+const $=s=>document.querySelector(s),doc=id=>'https://docs.google.com/document/d/'+id+'/edit',cash=doc('14J7luv8TuZ9P5gegFDOZbElboCW3XVWlYQWQG34xIQU'),fall='fallout-podcast',maude='themaudecastextendeduniverse',gh='https://github.com/boleary1599-wq/',pages='https://boleary1599-wq.github.io/',ep='episodes/podbean-d18fd85a1996b2.html',
+projects=[
+['Fallout','F.A.L.L.O.U.T.',fall,ep,{'Episode 63':pages+fall+'/'+ep,'Episode Bible':gh+fall+'/blob/main/EPISODE_MASTER_SPEC.md','Audit register':gh+fall+'/blob/main/TRANSCRIPT_AUDIT_REGISTER.md'}],
+['Blog','Behind the Yellow Door',null,null,{'Private preview':'https://behind-the-yellow-door-records.distinctmixer3.chatgpt.site','Record Blog Bible':doc('1iU5Wo9PU6MJBh915DXNXRBesIUHogfkDfLHQN3YtNo0')}],
+['Maudecast','Maudecast',maude,'index.html',{'Website':pages+maude+'/','Hub':'maudecast-hub.html','Design Bible':gh+maude+'/blob/main/DESIGN_CHEATSHEET.md'}],
+['Analytics','Analytics',maude,'index.html',{'Google Analytics':'https://analytics.google.com/','CA$H Bible':cash}],
+['Patreon','Patreon',null,null,{'Patreon':'https://www.patreon.com/','CA$H Bible':cash}],
+['Merch','Merchandise',null,null,{'Shop':'https://oleary1599-shop.fourthwall.com/products/statman-john-mug','Fourthwall':'https://admin.fourthwall.com/store/oleary1599/','CA$H Bible':cash}]]
+const stages=['Drafted','Edited','GLC reviewed','Formatted','Banked','Published','Live','Verified'],key='oms.production.v1'
+let data=[
+[[ 'EP63 · Transcript','146 provisional blocks. Opening attribution only.','Check speakers and paragraph sense from 04:43 against audio.','04'],['EP63 · Essay','Approved draft. GLC provisional.','Check historical claims and confirm the published text.','014'],['EP63 · Layout','Jump links, audio and results committed.','Find original artwork and check desktop and phone rendering.','34']],
+[['Private preview · 17 essays','Owner-only deployment. Links and year filter checked.','Review the cover treatment before any change to access.','34567']],
+[['Facebook links','Homepage and museum footer changes banked.','Test both links on desktop and mobile.','4']],
+[['GA4 · Homepage reception','Realtime page view confirmed on 13 December.','Recheck after the next tracking change.','4567'],['GA4 · Coverage','Other pages and consent behaviour still open.','Test rejection, secondary pages and outbound clicks.','']],
+[['Maudecast team access','Team invitation pending confirmation.','Confirm team access before scheduling promotion.','']],
+[['CASH-002 · Statman John Mug','Public product page and Add to Cart verified.','Check the product link after the next shop update.','4567']]]
+let n=0,blocked=false
+try{let old=localStorage.getItem(key);if(old)data=JSON.parse(old)}catch{blocked=true}
+function save(){try{if(blocked)throw Error();localStorage.setItem(key,JSON.stringify(data));$('#save').textContent='Saved in this browser'}catch{$('#save').textContent='Unsaved — export a backup now'}}
+function el(tag,parent,value){let e=document.createElement(tag);parent.append(e);if(value!=null)e.textContent=value;return e}
+projects.forEach(([id,name])=>el('a',$('#tabs'),name).href='#'+id)
+;['All items','Needs checking',...stages].forEach(x=>el('option',$('#filter'),x))
+function render(){
+let main=$('main');main.replaceChildren()
+data[n].forEach((row,i)=>{
+let [title,note,next,bits]=row,f=$('#filter').selectedIndex
+if(f===1&&bits.includes('7')||f>1&&!bits.includes(String(f-2)))return
+let a=el('article',main)
+el('small',a,bits.includes('7')?'✓ Verified':'○ Needs checking')
+el('h2',a,title);let checks=el('div',a);checks.className='checks'
+stages.forEach((s,j)=>{let l=el('label',checks),c=el('input',l);c.type='checkbox';c.checked=bits.includes(j);l.append(' '+s);c.onchange=()=>{row[3]=c.checked?bits+j:bits.replace(j,'');save();render()}})
+for(let k of [2,1,0]){let name=['Title','Evidence and notes','Next action'][k],p=a;if(k!==2){if(k===1)el('summary',el('details',a),'Evidence and title');p=a.lastChild}
+el('small',p,name);let t=el(k?'textarea':'input',p);if(!k)t.type='text';t.value=row[k];t.setAttribute('aria-label',name);t.oninput=()=>{row[k]=t.value;save();if(!k)a.querySelector('h2').textContent=t.value}}
+let del=el('button',a.lastChild,'Remove item');del.onclick=()=>{if(confirm('Remove this item?')){data[n].splice(i,1);save();render()}}
+})
+if(!main.children.length)el('p',main,'No matching items.')
+}
+async function openProject(){
+n=Math.max(0,projects.findIndex(p=>'#'+p[0]===location.hash))
+let [id,name,repo,path,links]=projects[n],current=n
+$('#head').textContent=name;document.querySelectorAll('nav a').forEach((a,i)=>a.setAttribute('aria-current',i===n))
+$('#links').replaceChildren();for(let [label,url] of Object.entries(links)){el('a',$('#links'),label).href=url;$('#links').append('　')}
+$('#filter').selectedIndex=0;$('form').hidden=true;$('form').reset();render()
+let feed=$('#feed');feed.textContent='Use the linked project records for this project.'
+if(!repo)return
+feed.textContent='Checking '+path
+try{let r=await fetch('https://api.github.com/repos/boleary1599-wq/'+repo+'/commits?per_page=3&path='+encodeURIComponent(path)),rows=await r.json();if(current!==n)return;if(!rows.length)throw Error()
+feed.textContent=path+' · Review changes before updating status.\n'
+for(let x of rows){let a=el('a',feed,x.commit.author.date.slice(0,10)+' · '+x.commit.message.split('\n')[0]);a.href=gh+repo+'/commit/'+x.sha;feed.append('\n')}
+}catch{if(current===n){feed.textContent='Automatic check unavailable. ';el('a',feed,'Check history').href=gh+repo+'/commits/main/'+path}}}
+$('#filter').onchange=render;$('#add').onclick=()=>{$('form').hidden=false;$('form input').focus()}
+$('form').onsubmit=e=>{e.preventDefault();let t=$('form input').value.trim();if(!t)return;data[n].unshift([t,'','','']);save();openProject()}
+$('#backup').onclick=()=>{let a=document.createElement('a');a.download='projman.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(data)]));a.click()}
+$('#restore').onclick=()=>$('#file').click()
+$('#file').onchange=async e=>{try{let v=JSON.parse(await e.target.files[0].text());if(!Array.isArray(v)||v.length!==6||!v.every(group=>Array.isArray(group)&&group.every(r=>Array.isArray(r)&&r.length===4&&r.every(x=>typeof x==='string')&&/^[0-7]*$/.test(r[3]))))throw Error();if(confirm('Replace all six local lists with this backup?')){data=v;blocked=false;save();render()}}catch{alert('Invalid backup')}e.target.value=''}
+$('#save').textContent=blocked?'Storage unavailable — export before leaving':'Starting checkpoints · 14 Dec 2026 · Local edits only'
+onhashchange=openProject;openProject()
+</script></html>
