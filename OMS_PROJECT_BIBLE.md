@@ -320,3 +320,6 @@ Dashboard commit 7193c7a verified by exact readback. Original comic portrait wit
 
 ### PROJMAN character refinement · 14 December 2026
 Supersedes the rocket portrait on the dashboard. Brendan wants a nerdier, old-school Head of Development. A quietly delighted record collector in square spectacles and a knitted tank top, pencil behind his ear, examining a seven-inch single from his carefully indexed box. His suggestions should feel like a fellow enthusiast sharing an intriguing detail. Portrait and first Fallout suggestion committed at eaec963 and verified by exact source readback.
+
+### PROJMAN portrait · 14 December 2026
+Brendan requested a simpler drawing. Dashboard portrait 24d8ae4 uses bold lines, plain yellow ground and flat colour. Retain the square specs, pencil, tank top and seven-inch single. Only the embedded image changed. Exact repository readback passed.
