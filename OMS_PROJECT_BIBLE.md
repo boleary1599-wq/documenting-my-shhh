@@ -326,3 +326,6 @@ Brendan requested a simpler drawing. Dashboard portrait 24d8ae4 uses bold lines,
 
 ### PROJMAN · 14 December 2026 · original portrait restored
 Brendan prefers the first portrait. Restored exact rocket image from 7193c7a. Act on it replaces Another idea. It opens an editable local work item with the pitch in notes and a concrete first step. Save idea retains an optional suggestion for later activation. No autonomous publishing or external execution. Commit 17af1f2 exact readback passed and six project logic tests passed with simulated controls.
+
+### PROJMAN suggestion mix · 14 December 2026
+Rotate practical next actions, looser tangents and wild cards by project visit or choice. Use the local checklist for the direct pitch and open the existing row. Label verified-item suggestions as follow-ups. Tangents and wild cards are curated prompts. Retain Act on it and Save idea. Source a72046e read back, three modes tested across all six projects.
