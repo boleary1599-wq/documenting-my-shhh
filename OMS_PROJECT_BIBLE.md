@@ -339,3 +339,6 @@ Brendan requires an action available immediately on click. Label the concrete ef
 ### EP63 public trailer · 14 December 2026
 PROJMAN 5e40d45 links to listener page. Brendan wants creative work to reach its intended audience. Distinguish a working preview from delivery. Identify the destination and verify the audience can use it. Obtain appropriate authorisation before external distribution.
 https://boleary1599-wq.github.io/fallout-podcast/#trailer-63 — public homepage, between hero and archive. Verified clean link after reload. Browser playback advanced from 40:23 through the cut to 81:35 and stopped at 81:39. Full episode link opened EP63. Streamed Podbean excerpts, no exported file or social posts. No transcript acceptance implied.
+
+## 14 December 2026 — Untitled Graphic Novel
+OMS → Writing → [Untitled Graphic Novel](https://boleary1599-wq.github.io/documenting-my-shhh/writing-hub.html#graphic-novel) links to the [project Bible](https://docs.google.com/document/d/15qyk8tuW7F-u4_r7hcMXwUrKUwB7zeVB3vg-jswpzpc/edit?usp=drivesdk). Soft conspiracy is a working description. Issue 01 has 24 planned pages. Opening panel undecided. Verified the Writing source at 3865871 and read the target document.
