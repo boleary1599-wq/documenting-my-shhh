@@ -89,6 +89,7 @@ const samples=[
 ['Of 412 recorded brews, 11 were consumed at the intended temperature.','Statman John, domestic period. Glazed ceramic. On loan until the kettle boils.','Tea Bags 2, Loose Leaf 1.\nPlain Flour 0, Self-Raising 4.\nMixed Herbs versus Allspice postponed owing to condensation.']]
 const source63='https://mcdn.podbean.com/mf/web/3nrfy8/fall_63_mac2finmix_mp39knht.mp3'
 function trailer(box){
+let live=el('a',box,'Open the public trailer on F.A.L.L.O.U.T. ↗');live.href='https://boleary1599-wq.github.io/fallout-podcast/#trailer-63';live.target='_blank';live.rel='noopener'
 el('p',box,'EP63 · Churchill falls off a bridge. Cut straight to the vote. Rough timings from the transcript.')
 let player=el('audio',box);player.preload='metadata';player.controls=true;player.style.width='100%';player.src=source63
 let status=el('small',box);status.setAttribute('role','status')
