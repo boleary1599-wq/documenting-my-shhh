@@ -346,3 +346,6 @@ OMS → Writing → [Untitled Graphic Novel](https://boleary1599-wq.github.io/do
 ## 14 December 2026 — Factory entrance and office
 Brendan requested the rules at full volume on black, followed on click by the French Disko line, then the OMS factory. Click the factory to reach the office. This supersedes the sparse opening header. Escape skips the entrance. The office wall chart has eleven shortcuts and Full chart. Portrait layouts put shortcuts below the desk. Full chart preserves the original constellation, working chats and management controls. Direct #chart bypasses the entrance.
 Commit 6f7eb026. GitHub source read back. Public HTML and both SVG illustration files matched the tested files. Chromium walkthrough at 390×844 and 1440×900 reached the office and opened Full chart. No One Take changes.
+
+## 14 December 2026 — Office priorities
+COO · Bizman and CPO · Projman share the first row in gold, above other shortcuts on desktop and below the desk on mobile. Navigation priority only. All 12 wall links retained. Chromium checks at 390 and 1440 confirmed order, alignment and click targets. Public HTML matched commit 3f85ddf8.
