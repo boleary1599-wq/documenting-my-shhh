@@ -323,3 +323,6 @@ Supersedes the rocket portrait on the dashboard. Brendan wants a nerdier, old-sc
 
 ### PROJMAN portrait · 14 December 2026
 Brendan requested a simpler drawing. Dashboard portrait 24d8ae4 uses bold lines, plain yellow ground and flat colour. Retain the square specs, pencil, tank top and seven-inch single. Only the embedded image changed. Exact repository readback passed.
+
+### PROJMAN · 14 December 2026 · original portrait restored
+Brendan prefers the first portrait. Restored exact rocket image from 7193c7a. Act on it replaces Another idea. It opens an editable local work item with the pitch in notes and a concrete first step. Save idea retains an optional suggestion for later activation. No autonomous publishing or external execution. Commit 17af1f2 exact readback passed and six project logic tests passed with simulated controls.
