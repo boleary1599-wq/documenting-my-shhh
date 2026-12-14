@@ -10,7 +10,7 @@
 #pitch{font:600 clamp(17px,2vw,22px)/1.32 Georgia,serif;color:inherit;margin:8px 0 14px;overflow-wrap:anywhere}
 #talk button{background:#123e40;color:white;margin:3px 5px 0 0}#talk button:hover{background:#943319}
 @media(max-width:600px){#studio{gap:10px;grid-template-columns:75px 1fr;align-items:start}#talk{padding:12px}#talk:before{top:28px}#talk button{font-size:13px;padding:8px}}
-</style>
+.desk{padding:12px 0}.desk button,.desk a{display:inline-block;margin:4px 10px 4px 0}.desk button:first-of-type{background:#b5f7d3;color:#092b21}.desk p{margin:4px 0 12px}.desk audio{display:block;margin:10px 0}.desk summary{margin:6px 0}article{scroll-margin-top:16px}</style>
 <header><a href="index.html">← OMS</a><small>✦ PROJMAN / PRODUCTION</small><a href="OMS_PROJECT_BIBLE.md">OMS Bible</a></header>
 <nav id=tabs></nav><h1 id=head></h1><div id=links></div>
 <section id=studio aria-label="Creative development">
@@ -55,7 +55,7 @@ const pitches=[
 [['The other side of the mug','What would Statman John put on the side of the mug only the drinker can see? I’m thinking one absurdly specific statistic.'],['A very small exhibition','What if we photographed the mug like a priceless museum acquisition? Little brass plaque, ludicrously careful lighting, the lot.']]
 ]
 const steps=[
-['Find a first-round exit in the episode results. Mark the timestamp of its strongest defence for a 30-second B-side.','Mark the start and end of one tangent and the exact moment the vote resumes.'],
+['Find a first-round exit in the episode results. Mark the timestamp of its strongest defence for a 30-second B-side.','Play both edits and choose the ending that lands better.'],
 ['Choose two records from different decades and note the timestamp of the shared sound on each.','Write down your first verdict and the moment on the record that changed it.'],
 ['Pick a prop and find its first appearance in the archive. Give it a museum label.','Choose an exhibit and write one conflicting claim for each guide.'],
 ['Record your predicted exit link and verify that its click event reaches GA4.','List pages visited in the past 30 days and check the oldest publication date against the archive.'],
@@ -79,30 +79,84 @@ let choices=[row&&[row[0],(row[2]===defaults[n] ? leads[n]+' ' : 'Shall we take 
 let order=[turn%3,(turn+1)%3,(turn+2)%3,3].map(i=>choices[i]).filter(Boolean)
 return order.find(x=>!data[n].some(r=>r[2]===x[1]||r[1]===x[1]))||order[0]}
 function speak(){let [title,line,step,row,lane]=idea();$('#lane').textContent=lane;$('#pitch').textContent=line;let started=data[n].some(r=>r[1].startsWith(line));let saved=started||data[n].some(r=>r[2]===line);$('#act').textContent=started?'Open work item':'Act on it';$('#keep').disabled=saved;$('#keep').textContent=saved?'Saved ✓':'Save idea'}
+const samples=[
+['Give me thirty seconds for Jingle Bell Rock. I know what the result says. Now listen to the bit at…', '', 'And now the results around the grounds. Protein Protection, steady. Unutterable, visibility poor. Bournemouth Runner, falling slowly. Paint Work, good. Further outbreaks of disagreement expected overnight.'],
+['Play the last ten seconds of ___, then the first ten of ___. Did you hear the same little ___?','The first time I heard ___ I thought ___. It took until ___ for me to notice ___.','LOST • A small, dry snare sound. Last heard leaving a provincial studio in 1978. Answers to a single tap.'],
+['Object 001 • ___ • First sighting ___ • Acquired under circumstances the museum is still trying to establish.','Guide A — This was the very chair.\nGuide B — There was never a chair.','00:14 • Heard coughing in the display case.\n00:19 • Checked the inventory. No lungs listed.\n00:23 • Exhibit asked for a lift home.'],
+['Prediction: the shop link.\nConsent setting: ___\nDestination clicked: ___\nGA4 event observed: ___','Last 30 days • Page / views / original publication date / possible follow-up','Four soft notes on an electric piano. Pause. A distant voice says, “Would the last visitor please return the headphones.”'],
+['Who deserves a minute of their own in the next Maudecast? Give us a name and one thing you’d let them do.','Headphones on. Five seconds of Maudecast. What on earth was going on here? Wildly inaccurate answers welcome.','You can see the hat quite clearly here. We’d already wrapped for the day when somebody pointed out that the actor had gone home wearing it.'],
+['Of 412 recorded brews, 11 were consumed at the intended temperature.','Statman John, domestic period. Glazed ceramic. On loan until the kettle boils.','Tea Bags 2, Loose Leaf 1.\nPlain Flour 0, Self-Raising 4.\nMixed Herbs versus Allspice postponed owing to condensation.']]
+const source63='https://mcdn.podbean.com/mf/web/3nrfy8/fall_63_mac2finmix_mp39knht.mp3'
+function trailer(box){
+el('p',box,'EP63 · Churchill falls off a bridge. Cut straight to the vote. Rough timings from the transcript.')
+let player=el('audio',box);player.preload='metadata';player.controls=true;player.style.width='100%';player.src=source63
+let status=el('small',box);status.setAttribute('role','status')
+let parts=[],index=0,timer
+function reset(){clearInterval(timer);player.pause();parts=[]}
+function segment(){
+let [from,to]=parts[index];status.textContent=index?'The vote':'Bournemouth • 40:23';player.currentTime=from
+player.play().catch(()=>{reset();status.textContent='Playback unavailable here. Open the source clips below.'})
+}
+function play(ending){
+reset();parts=[[2423,2436],ending];index=0;segment()
+timer=setInterval(()=>{if(!player.isConnected){reset();return}
+if(!parts.length||player.seeking||player.paused)return
+if(player.currentTime>=parts[index][1]){if(++index<parts.length)segment();else{reset();status.textContent='End of preview'}}},45)
+}
+el('button',box,'▶ Play 18s trailer').onclick=()=>play([4894,4899])
+el('button',box,'▶ Try the Jingle Bell Rock ending').onclick=()=>play([3697,3705])
+let links=el('p',box)
+for(let [label,range] of [['Churchill 40:23','2423,2436'],['Vote 81:34','4894,4899'],['Alternate 61:37','3697,3705']]){let a=el('a',links,label);a.href=source63+'#t='+range;a.target='_blank';links.append(' · ')}
+}
+function workshop(a,row){
+let [title,note,next]=row
+if(note==='PROJMAN idea')return
+let idx=[...pitches[n],wild[n]].findIndex(([t,l])=>t===title||note.startsWith(l))
+let box=el('div',a);box.className='desk'
+if(idx>=0)el('p',box,[...pitches[n],wild[n]][idx][1])
+if(n===0&&idx===1)trailer(box)
+let marker='\n\n—— Working draft ——\n'
+let draft=el('details',box);draft.open=idx>=0&&!(n===0&&idx===1)
+el('summary',draft,idx<0?'Start work here':'Working draft')
+let input=el('textarea',draft);input.rows=5;input.setAttribute('aria-label','Working draft')
+let initial=idx>=0?samples[n][idx]:next+'\n\n'
+if(n===0&&idx===1)initial='EP63 • 40:23–40:36 → 81:34–81:39\nAlternate ending • 61:37–61:45\nEdit notes: '
+input.value=note.includes(marker)?note.slice(note.indexOf(marker)+marker.length):initial
+let msg=el('small',draft,idx>=0?'Editable starting point · changes save in this browser':'')
+input.oninput=()=>{row[1]=row[1].split(marker)[0]+marker+input.value;save();msg.textContent=$('#save').textContent}
+el('button',draft,'Copy draft').onclick=async()=>{try{await navigator.clipboard.writeText(input.value);msg.textContent='Copied'}catch{input.select();msg.textContent='Select Copy to copy this draft.'}}
+el('button',draft,'Copy prompt for ChatGPT').onclick=async()=>{let task='Read the Master Bible Index and the relevant project Bible first. Work on '+projects[n][1]+' — '+row[0]+'. '+row[2]+'\n'+input.value+'\nProduce a usable first version. Verify sources and flag uncertainty. Keep it private.'
+try{await navigator.clipboard.writeText(task);msg.textContent='Copied. Paste into ChatGPT to continue.'}catch{let t=el('textarea',draft);t.value=task;t.select()}}
+let aLink=el('a',draft,'Open '+Object.keys(projects[n][4])[0]);aLink.href=Object.values(projects[n][4])[0];aLink.target='_blank'
+}
 function startWork(title,line,step,existing){
 let row=existing||data[n].find(r=>r[1].startsWith(line)||r[1]==='PROJMAN idea'&&r[2]===line)
 if(!row){row=[title,line,step,''];data[n].unshift(row)}
 else if(row[1]==='PROJMAN idea'){row[1]=line;row[2]=step}
 save();$('#filter').selectedIndex=0;render()
-let field=$('main').children[data[n].indexOf(row)].querySelector('textarea')
-field.focus();field.scrollIntoView({block:'center'})
+let card=$('main').children[data[n].indexOf(row)]
+let desk=card.querySelector('.desk')
+if(desk&&!desk.querySelector('audio'))desk.querySelector('details').open=true
+card.scrollIntoView({block:'start'})
 }
 $('#act').onclick=()=>{let args=idea();advance();startWork(...args)}
 $('#keep').onclick=()=>{let [title,line]=idea();advance();data[n].push([title,'PROJMAN idea',line,'']);save();$('#filter').selectedIndex=0;render()}
 function render(){
 speak()
-let main=$('main');main.replaceChildren()
+document.querySelectorAll('main audio').forEach(p=>p.pause());let main=$('main');main.replaceChildren()
 data[n].forEach((row,i)=>{
+if(n===0&&row[0]==='The accidental single'&&row[2]==='Mark the start and end of one tangent and the exact moment the vote resumes.')row[2]=steps[0][1]
 let [title,note,next,bits]=row,f=$('#filter').selectedIndex
 if(f===1&&(bits.includes('7')||note==='PROJMAN idea'&&!bits)||f>1&&!bits.includes(String(f-2)))return
 let a=el('article',main)
 el('small',a,bits.includes('7')?'✓ Verified':note==='PROJMAN idea'&&!bits?'✦ Saved idea':'○ Needs checking')
 el('h2',a,title)
 if(note==='PROJMAN idea'){let j=pitches[n].findIndex(p=>p[0]===title);el('button',a,'Act on it').onclick=()=>{let original=data[n].find(r=>r!==row&&r[0]===title&&r[2]&&next.endsWith(r[2]));if(original){data[n].splice(i,1);startWork(title,next,original[2],original)}else startWork(title,next,steps[n][j]||(wild[n][0]===title?wild[n][2]:next),row)}}
+workshop(a,row)
 let checks=el('div',a);checks.className='checks'
 stages.forEach((s,j)=>{let l=el('label',checks),c=el('input',l);c.type='checkbox';c.checked=bits.includes(j);l.append(' '+s);c.onchange=()=>{row[3]=c.checked?bits+j:bits.replace(j,'');save();render()}})
 for(let k of [2,1,0]){let name=['Title','Evidence and notes','Next action'][k],p=a;if(k!==2){if(k===1)el('summary',el('details',a),'Evidence and title');p=a.lastChild}
-el('small',p,name);let t=el(k?'textarea':'input',p);if(!k)t.type='text';t.value=row[k];t.setAttribute('aria-label',name);t.oninput=()=>{row[k]=t.value;save();if(!k){a.querySelector('h2').textContent=t.value;speak()}}}
+el('small',p,name);let t=el(k?'textarea':'input',p);if(!k)t.type='text';t.value=k===1?row[k].split('\n\n—— Working draft ——\n')[0]:row[k];t.setAttribute('aria-label',name);t.oninput=()=>{row[k]=t.value+(k===1&&row[1].includes('\n\n—— Working draft ——\n')?row[1].slice(row[1].indexOf('\n\n—— Working draft ——\n')):'');save();if(!k){a.querySelector('h2').textContent=t.value;speak()}}}
 let del=el('button',a.lastChild,'Remove item');del.onclick=()=>{if(confirm('Remove this item?')){data[n].splice(i,1);save();render()}}
 })
 if(!main.children.length)el('p',main,'No matching items.')
@@ -127,4 +181,9 @@ $('#restore').onclick=()=>$('#file').click()
 $('#file').onchange=async e=>{try{let v=JSON.parse(await e.target.files[0].text());if(!Array.isArray(v)||v.length!==6||!v.every(group=>Array.isArray(group)&&group.every(r=>Array.isArray(r)&&r.length===4&&r.every(x=>typeof x==='string')&&/^[0-7]*$/.test(r[3]))))throw Error();if(confirm('Replace all six local lists with this backup?')){data=v;blocked=false;save();render()}}catch{alert('Invalid backup')}e.target.value=''}
 $('#save').textContent=blocked?'Storage unavailable — export before leaving':'Starting checkpoints · 14 Dec 2026 · Local edits only'
 onhashchange=openProject;openProject()
+if(location.hash==='#trailer'){
+let card=Array.from(document.querySelectorAll('article')).find(a=>a.querySelector('audio'))
+if(!card){card=el('article',$('main'));$('#mainPreview')?.remove();card.id='mainPreview';$('main').prepend(card);el('h2',card,'The accidental single');trailer(card)}
+card.scrollIntoView({block:'start'})
+}
 </script></html>
