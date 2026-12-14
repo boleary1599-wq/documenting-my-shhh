@@ -342,3 +342,7 @@ https://boleary1599-wq.github.io/fallout-podcast/#trailer-63 — public homepage
 
 ## 14 December 2026 — Untitled Graphic Novel
 OMS → Writing → [Untitled Graphic Novel](https://boleary1599-wq.github.io/documenting-my-shhh/writing-hub.html#graphic-novel) links to the [project Bible](https://docs.google.com/document/d/15qyk8tuW7F-u4_r7hcMXwUrKUwB7zeVB3vg-jswpzpc/edit?usp=drivesdk). Soft conspiracy is a working description. Issue 01 has 24 planned pages. Opening panel undecided. Verified the Writing source at 3865871 and read the target document.
+
+## 14 December 2026 — Factory entrance and office
+Brendan requested the rules at full volume on black, followed on click by the French Disko line, then the OMS factory. Click the factory to reach the office. This supersedes the sparse opening header. Escape skips the entrance. The office wall chart has eleven shortcuts and Full chart. Portrait layouts put shortcuts below the desk. Full chart preserves the original constellation, working chats and management controls. Direct #chart bypasses the entrance.
+Commit 6f7eb026. GitHub source read back. Public HTML and both SVG illustration files matched the tested files. Chromium walkthrough at 390×844 and 1440×900 reached the office and opened Full chart. No One Take changes.
