@@ -329,3 +329,6 @@ Brendan prefers the first portrait. Restored exact rocket image from 7193c7a. Ac
 
 ### PROJMAN suggestion mix · 14 December 2026
 Rotate practical next actions, looser tangents and wild cards by project visit or choice. Use the local checklist for the direct pitch and open the existing row. Label verified-item suggestions as follow-ups. Tangents and wild cards are curated prompts. Retain Act on it and Save idea. Source a72046e read back, three modes tested across all six projects.
+
+### PROJMAN · actionable ideas · 14 December 2026
+Brendan found a checklist and timestamping instruction insufficient. Act on it should open usable material ahead of administration. Commit 1bda4dd read back exactly. The accidental single provides two streamed EP63 rough cuts based on transcript timings. Live player observed seeking from 40:23–40:36 to 81:34–81:39 or 61:37–61:45. Timing checks only, no listening judgement or exported audio. Direct preview projman.html?v=1bda4dd#trailer. Other curated ideas include editable starters and copy controls. Shipping forecast text visible on live dashboard. Draft changes use local notes. No publishing or external execution.
