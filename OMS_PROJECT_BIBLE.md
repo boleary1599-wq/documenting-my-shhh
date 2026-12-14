@@ -332,3 +332,6 @@ Rotate practical next actions, looser tangents and wild cards by project visit o
 
 ### PROJMAN · actionable ideas · 14 December 2026
 Brendan found a checklist and timestamping instruction insufficient. Act on it should open usable material ahead of administration. Commit 1bda4dd read back exactly. The accidental single provides two streamed EP63 rough cuts based on transcript timings. Live player observed seeking from 40:23–40:36 to 81:34–81:39 or 61:37–61:45. Timing checks only, no listening judgement or exported audio. Direct preview projman.html?v=1bda4dd#trailer. Other curated ideas include editable starters and copy controls. Shipping forecast text visible on live dashboard. Draft changes use local notes. No publishing or external execution.
+
+### PROJMAN direct action rule · 14 December 2026
+Brendan requires an action available immediately on click. Label the concrete effect. Act on it performs that action, never just creates or focuses a task. Save idea alone parks the suggestion. Commit b17fbbf exact source readback passed. Live trailer started with one click and advanced from 40:23 with five cards before and after. All 18 curated action mappings checked in code. Browser voices, clipboard and external account access depend on the device. Opening a site only opens it and does not complete the work there. No posting or automatic completion flags.
