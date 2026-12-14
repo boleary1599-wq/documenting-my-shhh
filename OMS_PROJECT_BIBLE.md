@@ -335,3 +335,7 @@ Brendan found a checklist and timestamping instruction insufficient. Act on it s
 
 ### PROJMAN direct action rule · 14 December 2026
 Brendan requires an action available immediately on click. Label the concrete effect. Act on it performs that action, never just creates or focuses a task. Save idea alone parks the suggestion. Commit b17fbbf exact source readback passed. Live trailer started with one click and advanced from 40:23 with five cards before and after. All 18 curated action mappings checked in code. Browser voices, clipboard and external account access depend on the device. Opening a site only opens it and does not complete the work there. No posting or automatic completion flags.
+
+### EP63 public trailer · 14 December 2026
+PROJMAN 5e40d45 links to listener page. Brendan wants creative work to reach its intended audience. Distinguish a working preview from delivery. Identify the destination and verify the audience can use it. Obtain appropriate authorisation before external distribution.
+https://boleary1599-wq.github.io/fallout-podcast/#trailer-63 — public homepage, between hero and archive. Verified clean link after reload. Browser playback advanced from 40:23 through the cut to 81:35 and stopped at 81:39. Full episode link opened EP63. Streamed Podbean excerpts, no exported file or social posts. No transcript acceptance implied.
