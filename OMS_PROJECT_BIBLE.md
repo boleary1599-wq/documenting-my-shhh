@@ -361,3 +361,13 @@ MAILMAN is the distinct correspondence avatar, not BIZMAN/Agent Cooper. This sup
 
 ## 17 December 2026 — Wellness Centre doorway
 CEO approved a top-right green Wellness Centre shortcut on the initial Laurie Anderson / Lou Reed rules screen. Source commit 8ab344a6c4b15d3ea34b6f2a199436f30e643b03; exact readback and preservation of original markup verified. Destination is an owner-only Google document (Drive metadata shared=false), not public HTML. Personal content and credentials must never be committed. Google account access is the security boundary; no separate PIN implemented. Live deployment, visual layout and signed-out denial test outstanding. Private document serves as the working record; no clinical assessment framework or scores applied.
+
+
+## Tomorrow pile — 17 December 2026
+
+CEO-pinned ideas for later consideration only; not active projects, deadlines or production commitments.
+
+- **ART — paintings book:** A physical, curated art catalogue of Brendan’s own paintings, inspired by the compact independent Japanese visual-archive books shown on 17 December 2026. Explore the format, cover stock and reproduction quality when activated. [Existing ART Bible](https://docs.google.com/document/d/1NnLShfgkmtimjc7FL_LFRMoRX5_3ainXGgXYqnyRwsk/edit).
+- **MAUDECAST — edited material book:** A possible compact physical anthology of selected, edited Maudecast material, inspired by the same visual-archive book format. Separate from the ongoing comprehensive archive and existing standalone books; selection, editing, layout and printing deferred. [Existing Maudecast Archive Books Bible](https://docs.google.com/document/d/1qH0c3R-uxJIKggC7iBzeu6XpgtM7vemdf6Y4Ud21U1Q/edit).
+
+Do not activate either without CEO approval. No new project Bible, production work, spending or deadline authorised.
