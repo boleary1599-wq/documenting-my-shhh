@@ -372,4 +372,6 @@ CEO-pinned ideas for later consideration only; not active projects, deadlines or
 
 - **THEATRE — plays archive and One Take Theatre:** Later, inventory original plays, adaptations and unfinished scripts; establish definitive versions, preserve originals, tidy formatting and credits, and consider a physical Collected Plays edition. Explore audio productions using One Take Theatre once reliable multi-voice audio generation and export are verified. Check collaborator approval and adaptation rights before release. Existing collaborative work remains ongoing independently; no script edits or production authorised by this pin.
 
+- **MAUDECAST ANNUAL:** A separate physical Maudecast annual, distinct from the edited-material anthology and comprehensive archive. Format, contents, edition and publication plans to be decided when activated.
+
 Do not activate any of these ideas without CEO approval. No new project Bible, production work, spending or deadline authorised.
