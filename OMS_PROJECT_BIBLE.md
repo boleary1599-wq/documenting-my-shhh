@@ -349,3 +349,7 @@ Commit 6f7eb026. GitHub source read back. Public HTML and both SVG illustration 
 
 ## 14 December 2026 — Office priorities
 COO · Bizman and CPO · Projman share the first row in gold, above other shortcuts on desktop and below the desk on mobile. Navigation priority only. All 12 wall links retained. Chromium checks at 390 and 1440 confirmed order, alignment and click targets. Public HTML matched commit 3f85ddf8.
+
+
+## 16 December 2026 — Executive avatar names and Lifted reporting (CEO approved)
+Brendan remains CEO. Agent Cooper (pigeon) is COO/BIZMAN; C-3PO is CPO/PROJMAN; Alvin Techman (robotic chipmunk) is CTO/TECHMAN. All three are executive peers reporting directly to Brendan; existing functional aliases and duties remain. Tunde is Lifted Project Manager reporting to C-3PO and collaborating closely with Alvin on technical delivery. Holmes, Merlin and Spock work under Tunde. Cooper belongs on the OMS-wide chart but not the dedicated Lifted chart; consult him only for relevant operations. These are functional AI avatars, not autonomous employees. Lifted authority: https://github.com/boleary1599-wq/how-lift-am-i/blob/main/PROJECT_BIBLE.md . No website or artwork change authorised by this registration.
