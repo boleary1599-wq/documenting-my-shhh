@@ -157,22 +157,42 @@ html:has(dialog[open].entrance){overflow:hidden}
 .cabinet-dialog-files a{display:grid;place-content:center;text-align:center;min-height:55px;padding:8px;border:1px solid #a98b4d;border-radius:3px;background:#e7cb8c;color:#34291b;text-decoration:none;font:700 15px/1.2 Arial,sans-serif;overflow-wrap:anywhere}
 .cabinet-dialog-files a:hover,.cabinet-dialog-files a:focus-visible{background:#fff0c0;outline:2px solid white;outline-offset:2px}
 @media(max-width:760px){.cabinet-drawers{display:none}.cabinet-mobile{position:absolute;z-index:2;top:31%;height:31%;padding:0 3px;display:flex;align-items:center;justify-content:center;border:1px solid #e4c783;background:#181b1580;color:#fff3cc;box-shadow:inset 0 0 12px #f5d68944;font:bold clamp(11px,2vw,14px)/1.15 Arial,sans-serif;cursor:pointer;text-shadow:0 1px 3px #000}.left-cabinet{left:18.8%;width:17%}.right-cabinet{left:51.5%;width:41%}.cabinet-mobile:focus-visible,.cabinet-mobile:hover{background:#393528d9;outline:2px solid #f6dfac;outline-offset:1px}.office-sign{padding:10px 3%}.office-sign h1{font-size:clamp(18px,4.7vw,30px)}.office-sign p{font-size:12px}.desk-chart{right:3%;bottom:4%;padding:8px 9px;font-size:12px}}
-</style><link rel="stylesheet" href="factory-scene.css"><link rel="stylesheet" href="office-scene.css"></head><body>
-<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance" aria-description="Continue to the next message"><span class="rules"><span>“Don't be afraid of anyone.</span><span>Get a really good bullshit detector.</span><strong>And be really, really tender.”</strong><cite>— Laurie Anderson &amp; Lou Reed</cite></span></button><a href="https://docs.google.com/document/d/1VGsBkyZqv19vzR22cUBGBvsrJe_HH8r76cAlqaPxZhA/edit" style="position:fixed;top:12px;right:16px;z-index:2147483647;background:#dce8df;color:#365b48;border-radius:24px;padding:10px 16px;font:600 14px Arial,sans-serif;text-decoration:none" target="_blank" rel="noopener noreferrer">🌿 Wellness Centre</a></dialog>
+
+/* OMS arrival sequence — 18 December 2026. The original office and chart remain untouched. */
+.entrance.moon-gate{background:#030303 var(--oms-moon-factory,var(--oms-factory-photo,url(factory.svg))) center center/cover no-repeat;align-items:flex-end;padding:0 16px 7svh}
+.entrance.moon-gate .factory-enter{background:#121411ea}
+.entrance.entrance-dark{background:#000;flex-direction:column}
+.entrance .darkness-title{font:900 clamp(45px,10vw,146px)/.91 Arial,sans-serif;letter-spacing:-.055em;color:#f5f4ef;text-transform:uppercase;text-wrap:balance}
+.entrance .darkness-title em{font-style:normal;color:#d7b669}
+.entrance .darkness-credit{font:14px/1.5 monospace;color:#aaa;margin-top:24px}
+.entrance .arrival-hint{font:14px/1.5 monospace;color:#b8b8b8;letter-spacing:.05em;margin-top:34px}
+.entrance-listen{position:fixed;left:50%;bottom:8svh;transform:translateX(-50%);z-index:2147483647;color:#e8ca82;font:15px/1.4 monospace;text-decoration:underline;text-underline-offset:5px;background:#000c;padding:14px 19px;border:1px solid #826a3c}
+.entrance-listen[hidden]{display:none}
+.entrance.moon-light{background:#000;isolation:isolate;align-items:flex-end;overflow:hidden;padding:0 16px 8svh}
+.entrance.moon-light::before{content:"";position:absolute;inset:0;background-image:radial-gradient(ellipse at 50% 48%,transparent 0%,#0007 21%,#000e 58%,#000 82%),var(--oms-moon-factory,var(--oms-factory-photo,url(factory.svg)));background-position:center,28% 30%;background-size:cover,260% auto;background-repeat:no-repeat;z-index:-1}
+.entrance.moon-light .arrival-hint{color:#d2c4a8;text-shadow:0 2px 4px black;background:#0009;padding:10px 14px}
+.entrance .fight{padding:15px;max-width:1180px}
+@media(max-width:600px){.entrance.moon-gate{background-size:contain;background-position:center}.entrance.moon-light::before{background-size:cover,340% auto;background-position:center,30% 35%}.entrance .darkness-title{font-size:clamp(40px,11vw,75px)}.entrance-listen{bottom:11svh;white-space:nowrap}.entrance .rules{padding:7svh 0}}
+</style><link rel="stylesheet" href="moon-factory.css"><link rel="stylesheet" href="factory-scene.css"><link rel="stylesheet" href="office-scene.css"></head><body>
+<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance moon-gate" aria-label="Enter OMS Industries, Lancashire mill on the Moon"><span class="factory-enter">ENTER OMS INDUSTRIES</span></button><a href="https://docs.google.com/document/d/1VGsBkyZqv19vzR22cUBGBvsrJe_HH8r76cAlqaPxZhA/edit" style="position:fixed;top:12px;right:16px;z-index:2147483647;background:#dce8df;color:#365b48;border-radius:24px;padding:10px 16px;font:600 14px Arial,sans-serif;text-decoration:none" target="_blank" rel="noopener noreferrer">🌿 Wellness Centre</a><a class="entrance-listen" href="https://open.spotify.com/search/George%20Harrison%20Beware%20of%20Darkness" target="_blank" rel="noopener noreferrer" hidden>Listen to George Harrison</a></dialog>
+<template id="oms-entrance-rules"><span class="rules"><span>“Don't be afraid of anyone.</span><span>Get a really good bullshit detector.</span><strong>And be really, really tender.”</strong><cite>— Laurie Anderson &amp; Lou Reed</cite></span></template>
 <script>
 (()=>{
- const gate=document.querySelector('dialog.entrance'), button=gate.querySelector('button');
+ const gate=document.querySelector('dialog.entrance'),button=gate.querySelector('button'),listen=gate.querySelector('.entrance-listen');
  if(location.hash || !gate.showModal)return;
- gate.showModal();gate.style.display='flex';
+ const scenes=[
+  {style:'moon-gate',html:'<span class="factory-enter">ENTER OMS INDUSTRIES</span>',label:'Enter OMS Industries, Lancashire mill on the Moon'},
+  {style:'entrance-dark',html:document.getElementById('oms-entrance-rules').innerHTML,label:'Laurie Anderson and Lou Reed’s three rules. Continue.'},
+  {style:'entrance-dark',html:'<span class="darkness-title">BEWARE OF <em>DARKNESS</em></span><span class="darkness-credit">George Harrison</span><span class="arrival-hint">Continue</span>',label:'Beware of Darkness. Continue.',listen:true},
+  {style:'moon-light',html:'<span class="arrival-hint">Continue</span>',label:'A single illuminated window in the lunar factory. Continue.'},
+  {style:'entrance-dark',html:'<span class="rules fight">There are still things worth fighting for.</span>',label:'There are still things worth fighting for. Enter the OMS office.'}
+ ];
+ let step=0;
+ function showScene(){const scene=scenes[step];button.className='entrance '+scene.style;button.innerHTML=scene.html;button.setAttribute('aria-label',scene.label);listen.hidden=!scene.listen;}
  function enter(event){if(event?.type==='cancel')event.preventDefault();gate.close();gate.remove();window.scrollTo(0,0);document.getElementById('office-title')?.focus({preventScroll:true})}
  gate.oncancel=enter;
- button.onclick=()=>{
- button.innerHTML='<span class="rules fight">There are still things worth fighting for.</span>';
- button.setAttribute('aria-label','There are still things worth fighting for. Enter OMS factory');
- button.onclick=()=>{
- button.classList.add('mill');button.innerHTML='<span class="factory-enter">ENTER OMS INDUSTRIES</span>';button.setAttribute('aria-label','Enter the OMS office');button.onclick=enter;
- };
- };
+ button.onclick=()=>{if(step===scenes.length-1){enter();return;}step++;showScene();};
+ showScene();gate.showModal();gate.style.display='flex';
 })();
 </script>
 <section id="oms-office" class="records-office" aria-labelledby="office-title">
