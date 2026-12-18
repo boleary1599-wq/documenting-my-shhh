@@ -404,3 +404,7 @@ CEO named Boswell Biscuit as his personal assistant, distinct from COO/Coop, Mai
 
 ### Idea pile — Jeff Apple audiobook / One Take audiobook mode (18 December 2026)
 Parked by CEO for later: self-narrated audiobook of *Jeff Apple: The Price of Everything*, including Brendan's own Jeff Apple character voice. Explore an Audiobook mode alongside One Take Studio or One Take Theatre (placement not decided): chapter-by-chapter manuscript display, recording and retakes, chapter assembly, consistent audio levels, and chapter/file export. Preserve the approved published manuscript. No recording, app development, distribution, expenditure or deadline authorised; reactivate only when CEO requests.
+
+
+### 18 December 2026 — Harrison reference relocated
+CEO requested Beware of Darkness near Wellness. Homepage commit `41b9c17337e93407c6b7b4167a1b72afc3d5945f` exact source readback passed; Harrison title and optional listening link now beside Wellness shortcut, removed compulsory Harrison scene. Four arrival scenes remain; office and chart suffix unchanged. Live desktop/mobile and independent editorial review outstanding; not certified. Next grand industrial reception foyer, retaining cabinet navigation. No private Wellness content changed.
