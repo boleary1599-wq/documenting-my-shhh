@@ -408,3 +408,7 @@ Parked by CEO for later: self-narrated audiobook of *Jeff Apple: The Price of Ev
 
 ### 18 December 2026 — Harrison reference relocated
 CEO requested Beware of Darkness near Wellness. Homepage commit `41b9c17337e93407c6b7b4167a1b72afc3d5945f` exact source readback passed; Harrison title and optional listening link now beside Wellness shortcut, removed compulsory Harrison scene. Four arrival scenes remain; office and chart suffix unchanged. Live desktop/mobile and independent editorial review outstanding; not certified. Next grand industrial reception foyer, retaining cabinet navigation. No private Wellness content changed.
+
+
+### 18 December 2026 — SVG reception prototype
+CEO approved SVG/CSS alternative to generated image. Homepage commit `55cef807b8096e96e6909dabbebfa7d78d9d10f6` exact source readback passed; original office/chart suffix byte-identical. New foyer before records office, brick arches, iron columns, staircase, reception desk, six navigation links to existing destinations, mobile two-column layout, entrance focus redirected to foyer. Department grouping provisional; Music and Coaching are direct links rather than full department hubs. Independent Editor and live desktop/mobile verification outstanding; prototype not yet certified.
