@@ -398,3 +398,6 @@ Asset: `moon-factory.css` (original generated WebP 1600×900, SHA-256 d9e3a3fe57
 
 ### New OMS staff names — 18 December 2026
 CEO named Marco (chef; reference Marco Pierre White) and agreed Louis (accountant; pop-culture name reference Louis Tully). These are functional OMS avatars only, not real people, and no financial account access, autonomous trading, spending or new website department has been implemented. Chef/accountant portraits and functional destinations remain to be designed separately if requested.
+
+### BOSWELL BISCUIT — 18 December 2026
+CEO named Boswell Biscuit as his personal assistant, distinct from COO/Coop, Mailman, Marco and Louis. Functional OMS avatar name only; specific duties, character image and site doorway have not yet been specified or implemented.
