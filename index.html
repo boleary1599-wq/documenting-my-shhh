@@ -174,7 +174,7 @@ html:has(dialog[open].entrance){overflow:hidden}
 .entrance .fight{padding:15px;max-width:1180px}
 @media(max-width:600px){.entrance.moon-gate{background-size:contain;background-position:center}.entrance.moon-light::before{background-size:cover,340% auto;background-position:center,30% 35%}.entrance .darkness-title{font-size:clamp(40px,11vw,75px)}.entrance-listen{bottom:11svh;white-space:nowrap}.entrance .rules{padding:7svh 0}}
 </style><link rel="stylesheet" href="moon-factory.css"><link rel="stylesheet" href="factory-scene.css"><link rel="stylesheet" href="office-scene.css"></head><body>
-<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance moon-gate" aria-label="Enter OMS Industries, Lancashire mill on the Moon"><span class="factory-enter">ENTER OMS INDUSTRIES</span></button><a href="https://docs.google.com/document/d/1VGsBkyZqv19vzR22cUBGBvsrJe_HH8r76cAlqaPxZhA/edit" style="position:fixed;top:12px;right:16px;z-index:2147483647;background:#dce8df;color:#365b48;border-radius:24px;padding:10px 16px;font:600 14px Arial,sans-serif;text-decoration:none" target="_blank" rel="noopener noreferrer">🌿 Wellness Centre</a><a class="entrance-listen" href="https://open.spotify.com/search/George%20Harrison%20Beware%20of%20Darkness" target="_blank" rel="noopener noreferrer" hidden>Listen to George Harrison</a></dialog>
+<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance moon-gate" aria-label="Enter OMS Industries, Lancashire mill on the Moon"><span class="factory-enter">ENTER OMS INDUSTRIES</span></button><a href="https://docs.google.com/document/d/1VGsBkyZqv19vzR22cUBGBvsrJe_HH8r76cAlqaPxZhA/edit" style="position:fixed;top:12px;right:16px;z-index:2147483647;background:#dce8df;color:#365b48;border-radius:24px;padding:10px 16px;font:600 14px Arial,sans-serif;text-decoration:none" target="_blank" rel="noopener noreferrer">🌿 Wellness Centre<br><span style="font-size:11px;font-weight:400">Beware of Darkness — George Harrison</span></a><a class="entrance-listen" style="position:fixed;top:76px;right:16px;bottom:auto;left:auto;transform:none;font-size:11px" href="https://open.spotify.com/search/George%20Harrison%20Beware%20of%20Darkness" target="_blank" rel="noopener noreferrer">Listen to George Harrison</a></dialog>
 <template id="oms-entrance-rules"><span class="rules"><span>“Don't be afraid of anyone.</span><span>Get a really good bullshit detector.</span><strong>And be really, really tender.”</strong><cite>— Laurie Anderson &amp; Lou Reed</cite></span></template>
 <script>
 (()=>{
@@ -183,12 +183,11 @@ html:has(dialog[open].entrance){overflow:hidden}
  const scenes=[
   {style:'moon-gate',html:'<span class="factory-enter">ENTER OMS INDUSTRIES</span>',label:'Enter OMS Industries, Lancashire mill on the Moon'},
   {style:'entrance-dark',html:document.getElementById('oms-entrance-rules').innerHTML,label:'Laurie Anderson and Lou Reed’s three rules. Continue.'},
-  {style:'entrance-dark',html:'<span class="darkness-title">BEWARE OF <em>DARKNESS</em></span><span class="darkness-credit">George Harrison</span><span class="arrival-hint">Continue</span>',label:'Beware of Darkness. Continue.',listen:true},
   {style:'moon-light',html:'<span class="arrival-hint">Continue</span>',label:'A single illuminated window in the lunar factory. Continue.'},
   {style:'entrance-dark',html:'<span class="rules fight">There are still things worth fighting for.</span>',label:'There are still things worth fighting for. Enter the OMS office.'}
  ];
  let step=0;
- function showScene(){const scene=scenes[step];button.className='entrance '+scene.style;button.innerHTML=scene.html;button.setAttribute('aria-label',scene.label);listen.hidden=!scene.listen;}
+ function showScene(){const scene=scenes[step];button.className='entrance '+scene.style;button.innerHTML=scene.html;button.setAttribute('aria-label',scene.label);listen.hidden=false;}
  function enter(event){if(event?.type==='cancel')event.preventDefault();gate.close();gate.remove();window.scrollTo(0,0);document.getElementById('office-title')?.focus({preventScroll:true})}
  gate.oncancel=enter;
  button.onclick=()=>{if(step===scenes.length-1){enter();return;}step++;showScene();};
