@@ -401,3 +401,6 @@ CEO named Marco (chef; reference Marco Pierre White) and agreed Louis (accountan
 
 ### BOSWELL BISCUIT — 18 December 2026
 CEO named Boswell Biscuit as his personal assistant, distinct from COO/Coop, Mailman, Marco and Louis. Functional OMS avatar name only; specific duties, character image and site doorway have not yet been specified or implemented.
+
+### Idea pile — Jeff Apple audiobook / One Take audiobook mode (18 December 2026)
+Parked by CEO for later: self-narrated audiobook of *Jeff Apple: The Price of Everything*, including Brendan's own Jeff Apple character voice. Explore an Audiobook mode alongside One Take Studio or One Take Theatre (placement not decided): chapter-by-chapter manuscript display, recording and retakes, chapter assembly, consistent audio levels, and chapter/file export. Preserve the approved published manuscript. No recording, app development, distribution, expenditure or deadline authorised; reactivate only when CEO requests.
