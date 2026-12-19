@@ -416,3 +416,7 @@ CEO approved SVG/CSS alternative to generated image. Homepage commit `55cef807b8
 
 ## 19 December 2026 — NHCTF routing repair
 CEO authorised permanent Theatre/NHCTF pathways. Master Bible Index now contains a verified NHCTF routing entry with original archive and Different Universes folder links. OMS index.html governance navigation now includes Theatre / NHCTF linking to that index; source readback verified (commit 85c81694605f4664b4c991935296256265462ca0). Live deployment not tested. Dedicated NHCTF Bible remains unrecovered; no replacement created. Next: recover authoritative Bible and connect dedicated Theatre department page; preserve archive permissions and originals.
+
+
+## 19 December 2026 — NHCTF Bible established
+CEO authorised a new authoritative [NHCTF Project Bible](https://docs.google.com/document/d/1JNukZAztfgLx8N-LYoXGaVy5P9GlhtuOCNRAnYHLuB8/edit). Master Bible Index linked and verified. Reconcile any earlier Bible if recovered. Volume 01 definitive Wigan 2017 script recovered; next book assembly preparation.
