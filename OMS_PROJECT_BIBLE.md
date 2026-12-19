@@ -1,5 +1,7 @@
 # Organising My Shit (OMS) — Project Bible
 
+**NHCTF / Theatre Project Bible:** https://docs.google.com/document/d/1JNukZAztfgLx8N-LYoXGaVy5P9GlhtuOCNRAnYHLuB8/edit
+
 **Project:** Documenting My Shit / OMS  
 **Repository:** https://github.com/boleary1599-wq/documenting-my-shhh  
 **Live hub:** https://boleary1599-wq.github.io/documenting-my-shhh/  
