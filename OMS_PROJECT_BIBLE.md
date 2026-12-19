@@ -412,3 +412,7 @@ CEO requested Beware of Darkness near Wellness. Homepage commit `41b9c17337e9340
 
 ### 18 December 2026 — SVG reception prototype
 CEO approved SVG/CSS alternative to generated image. Homepage commit `55cef807b8096e96e6909dabbebfa7d78d9d10f6` exact source readback passed; original office/chart suffix byte-identical. New foyer before records office, brick arches, iron columns, staircase, reception desk, six navigation links to existing destinations, mobile two-column layout, entrance focus redirected to foyer. Department grouping provisional; Music and Coaching are direct links rather than full department hubs. Independent Editor and live desktop/mobile verification outstanding; prototype not yet certified.
+
+
+## 19 December 2026 — NHCTF routing repair
+CEO authorised permanent Theatre/NHCTF pathways. Master Bible Index now contains a verified NHCTF routing entry with original archive and Different Universes folder links. OMS index.html governance navigation now includes Theatre / NHCTF linking to that index; source readback verified (commit 85c81694605f4664b4c991935296256265462ca0). Live deployment not tested. Dedicated NHCTF Bible remains unrecovered; no replacement created. Next: recover authoritative Bible and connect dedicated Theatre department page; preserve archive permissions and originals.
