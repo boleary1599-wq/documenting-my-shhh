@@ -422,3 +422,7 @@ CEO authorised permanent Theatre/NHCTF pathways. Master Bible Index now contains
 
 ## 19 December 2026 — NHCTF Bible established
 CEO authorised a new authoritative [NHCTF Project Bible](https://docs.google.com/document/d/1JNukZAztfgLx8N-LYoXGaVy5P9GlhtuOCNRAnYHLuB8/edit). Master Bible Index linked and verified. Reconcile any earlier Bible if recovered. Volume 01 definitive Wigan 2017 script recovered; next book assembly preparation.
+
+
+## 20 December 2026 — Reception separation interim update
+CEO approved retaining lunar artwork, removing opening Wellness shortcut, three arrival scenes (factory, rules, illuminated window), quote in reception, Cooper entry, separate records office and department navigation. Homepage commit db81790b3ad42f09c2a9926e43b15564f934e775 exact readback verified. SVG hidden, existing office photo reused as interim reception backdrop, hash-based room visibility added, Wellness remains in reception, Cooper links to existing COO dashboard. Dedicated photorealistic grand reception and Cooper portrait not yet produced; live browser and independent editorial verification outstanding. Not final Bible-standard visual acceptance. Existing cabinet and chart source retained apart from surrounding navigation and room visibility rules.
