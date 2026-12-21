@@ -426,3 +426,7 @@ CEO authorised a new authoritative [NHCTF Project Bible](https://docs.google.com
 
 ## 20 December 2026 — Reception separation interim update
 CEO approved retaining lunar artwork, removing opening Wellness shortcut, three arrival scenes (factory, rules, illuminated window), quote in reception, Cooper entry, separate records office and department navigation. Homepage commit db81790b3ad42f09c2a9926e43b15564f934e775 exact readback verified. SVG hidden, existing office photo reused as interim reception backdrop, hash-based room visibility added, Wellness remains in reception, Cooper links to existing COO dashboard. Dedicated photorealistic grand reception and Cooper portrait not yet produced; live browser and independent editorial verification outstanding. Not final Bible-standard visual acceptance. Existing cabinet and chart source retained apart from surrounding navigation and room visibility rules.
+
+
+## 21 December 2026 — CEO motto plaque
+CEO requested the new motto somewhere cool in the factory. Brass-style plaque in grand reception, before department doors: “Take every stupid idea you have and push it until it explodes.” Existing entrance, reception motto, doors, office and chart preserved. Homepage commit fda48ef0642d4bb6649233627bd4b3460c1181cd; exact source readback and removal-equivalence check passed. Live visual and independent Editor verification pending. Second motto not recalled; no substitute invented.
