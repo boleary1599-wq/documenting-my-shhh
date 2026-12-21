@@ -430,3 +430,7 @@ CEO approved retaining lunar artwork, removing opening Wellness shortcut, three 
 
 ## 21 December 2026 — CEO motto plaque
 CEO requested the new motto somewhere cool in the factory. Brass-style plaque in grand reception, before department doors: “Take every stupid idea you have and push it until it explodes.” Existing entrance, reception motto, doors, office and chart preserved. Homepage commit fda48ef0642d4bb6649233627bd4b3460c1181cd; exact source readback and removal-equivalence check passed. Live visual and independent Editor verification pending. Second motto not recalled; no substitute invented.
+
+
+## 21 December 2026 — Education department rename
+CEO approved Education & Coaching Global as OMS department name. Reception doorway renamed, existing coaching-hub destination and all project labels retained. Homepage commit 17cbf70a90db0a9f5a1009defc263dfb0c8a89d4; exact readback and single-change preservation check passed. Alan appointment and Brendan/Adam joint project registration are separate next steps. No school materials republished. Live visual and independent Editor review outstanding.
