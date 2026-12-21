@@ -434,3 +434,7 @@ CEO requested the new motto somewhere cool in the factory. Brass-style plaque in
 
 ## 21 December 2026 — Education department rename
 CEO approved Education & Coaching Global as OMS department name. Reception doorway renamed, existing coaching-hub destination and all project labels retained. Homepage commit 17cbf70a90db0a9f5a1009defc263dfb0c8a89d4; exact readback and single-change preservation check passed. Alan appointment and Brendan/Adam joint project registration are separate next steps. No school materials republished. Live visual and independent Editor review outstanding.
+
+
+## 21 December 2026 — Education leadership and Global Coaching
+CEO appointed Alan Watts as fictional OMS Head of Education, overseeing Education & Coaching Global. Global Coaching is a distinct joint project run by Brendan and Adam, not by Alan; equal input on joint research and conference work. Existing Coaching Bible V0.23 remains authoritative for coaching research; six worldwide conference candidates and target three presentations in 2027–28, subject to joint agreement. Department hub labels and leadership added at 4efdff037c8e8753f1da2e5b273dc8a5e7e1df49; exact source readback passed. Existing Bible link preserved. No school material republished, spending, or representation of Adam's consent to commercial activity. Live visual and independent Editor verification outstanding. Next: inventory resources and recover remaining original frameworks before research drafting.
