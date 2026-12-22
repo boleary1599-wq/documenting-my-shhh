@@ -173,8 +173,8 @@ html:has(dialog[open].entrance){overflow:hidden}
 .entrance.moon-light .arrival-hint{color:#d2c4a8;text-shadow:0 2px 4px black;background:#0009;padding:10px 14px}
 .entrance .fight{padding:15px;max-width:1180px}
 @media(max-width:600px){.entrance.moon-gate{background-size:contain;background-position:center}.entrance.moon-light::before{background-size:cover,340% auto;background-position:center,30% 35%}.entrance .darkness-title{font-size:clamp(40px,11vw,75px)}.entrance-listen{bottom:11svh;white-space:nowrap}.entrance .rules{padding:7svh 0}}
-</style><link rel="stylesheet" href="moon-factory.css"><link rel="stylesheet" href="factory-scene.css"><link rel="stylesheet" href="office-scene.css"></head><body>
-<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance moon-gate" aria-label="Enter OMS Industries, Lancashire mill on the Moon"><span class="factory-enter">ENTER OMS INDUSTRIES</span></button></dialog>
+</style><link rel="stylesheet" href="moon-factory.css"><link rel="stylesheet" href="factory-scene.css"><link rel="stylesheet" href="office-scene.css"><style>.moon-portals{position:absolute;top:16px;left:16px;z-index:20;display:flex;gap:18px}.moon-portals a{display:flex;flex-direction:column;align-items:center;color:#eee;font:11px monospace;text-decoration:none;text-shadow:0 1px 4px #000;padding:6px}.moon-portals i{display:block;width:15px;height:24px;background:#edc72e;border:1px solid #ffe78a;border-radius:1px;position:relative;margin-bottom:5px}.moon-portals i:after{content:"";position:absolute;right:2px;top:12px;width:3px;height:3px;background:#332800;border-radius:50%}.moon-portals a:focus-visible{outline:2px solid white}.moon-portals[hidden]{display:none}</style></head><body>
+<dialog class="entrance" style="display:none" aria-label="OMS entrance"><button type="button" class="entrance moon-gate" aria-label="Enter OMS Industries, Lancashire mill on the Moon"><span class="factory-enter">ENTER OMS INDUSTRIES</span></button><nav class="moon-portals" aria-label="Maudeyverse doors"><a href="imfdb5.html"><i aria-hidden="true"></i>IMFDB5</a><a href="space-heaven.html"><i aria-hidden="true"></i>Space Heaven</a></nav></dialog>
 <template id="oms-entrance-rules"><span class="rules"><span>“Don't be afraid of anyone.</span><span>Get a really good bullshit detector.</span><strong>And be really, really tender.”</strong><cite>— Laurie Anderson &amp; Lou Reed</cite></span></template>
 <script>
 (()=>{
@@ -186,7 +186,7 @@ html:has(dialog[open].entrance){overflow:hidden}
   {style:'moon-light',html:'<span class="arrival-hint">Continue</span>',label:'A single illuminated window in the lunar factory. Continue.'}
  ];
  let step=0;
- function showScene(){const scene=scenes[step];button.className='entrance '+scene.style;button.innerHTML=scene.html;button.setAttribute('aria-label',scene.label);}
+ function showScene(){const scene=scenes[step];gate.querySelector(".moon-portals").hidden=step!==0;button.className='entrance '+scene.style;button.innerHTML=scene.html;button.setAttribute('aria-label',scene.label);}
  function enter(event){if(event?.type==='cancel')event.preventDefault();gate.close();gate.remove();window.scrollTo(0,0);document.getElementById('foyer-title')?.focus({preventScroll:true})}
  gate.oncancel=enter;
  button.onclick=()=>{if(step===scenes.length-1){enter();return;}step++;showScene();};
