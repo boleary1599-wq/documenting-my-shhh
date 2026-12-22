@@ -455,3 +455,6 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 22 December — CEO approved visible cast gallery instead of dropdowns. IMFDB5 already has open cards; Space Heaven converted all 38 grouped profiles to open cards with initials placeholders, preserving every biography, source and route. Commit 7dbf5570898ec6546765954bd7872c6e901c5306; exact readback passed. Original portraits, individual grouped-name splitting, live rendering and independent Editor review pending. Apply visible cards to subsequent worlds.
+
+
+22 December — Edge of Space Time working gallery published: 51 visible historical profile cards across seven exhibit groups, S5/6/10/12 I/II and S10 register evidence. Four research sweeps; fifth performed-transcript sweep outstanding. Contradictory deaths and repeated era entries labelled. Initials placeholders; Springfield onward door retained. Commit 10218be65c00bfc448a419c35b17f70696eb7ba5; exact readback passed. Live visual and independent Editor review pending. CEO requested overnight checkpoint here; next Springfield after outstanding audit.
