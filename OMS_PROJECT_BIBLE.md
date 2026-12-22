@@ -452,3 +452,6 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 22 December — Space Heaven populated after five research passes (performed transcript sweep incomplete; website episode archive only links S1). Original S10, S11, S12 I/II and S10 register consulted. Eight exhibit areas, 38 expandable grouped profiles, not unique residents; seven approved areas plus Space Heaven Heaven from S12 II. Conflicting Six Squares rosters separated, Wet Panther status disputed, historical eras and script-only provenance marked; linked Limbo distinguished from Heaven. Onward yellow door retained. Commit 957d2e158a1b976db672b6e628fbdad78eb56fa0 exact source readback passed. Independent Editor, performed recordings, exhaustive source reconciliation, artwork and live rendering remain pending. Working archive prototype, not final canon certification.
+
+
+22 December — CEO approved visible cast gallery instead of dropdowns. IMFDB5 already has open cards; Space Heaven converted all 38 grouped profiles to open cards with initials placeholders, preserving every biography, source and route. Commit 7dbf5570898ec6546765954bd7872c6e901c5306; exact readback passed. Original portraits, individual grouped-name splitting, live rendering and independent Editor review pending. Apply visible cards to subsequent worlds.
