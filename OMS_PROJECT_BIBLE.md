@@ -447,3 +447,5 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 22 December — Corrected Maudeyverse route from recovered CEO morning instruction: Moon → IMFDB 5 or Space Heaven → Edge of Space Time → Springfield → Springfield Township → Turnpike → Oklahoma → Wesley Mans / IMFDB 1 → Sunderland Island → Wee Wee Principality → Even Weir Republic → Moon. Eleven white starter pages with black titles and next yellow doors committed and individually read back exactly. Last route commit f3635e100695ed44b193ad5bdcc5520329852419. Live browser traversal and independent Editor pending. Supersedes direct return links.
+
+22 December — CEO confirmed all circuit links work. Approved four-area IMFDB5 historical cast layout. Populated 57 designations (not unique individuals) from two original spin-off documents and S11–12 Archive Bible register; clickable text profiles, explicit uncertain fates and era separation, onward route preserved. Commit 4017164298956d109d8edb41a7aab78c460ab74c. Original artwork, primary season-book reconciliation, live rendering and independent Editor review pending. No simultaneous residency asserted.
