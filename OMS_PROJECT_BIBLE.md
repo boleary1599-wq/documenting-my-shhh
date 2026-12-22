@@ -461,3 +461,6 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 23 December — IMFDB5 minimalist arrival and compact character directory implemented in 5f34d8ce8c0dce8580b8994254bc34e25db9eb78. Factory HQ icon, onward yellow door, title and Characters scroll link; four columns, five-row viewport sizing, initials beside names. All 57 original profile cards and source notes retained verbatim in hidden archive. Exact source readback passed. Individual handbook links, portraits, live visual and independent Editor verification outstanding. Other ten pages unchanged.
+
+
+23 December — Space Heaven minimalist arrival and directory committed 5601cbbee1d17bc5819b157d31afe17cd26bf49b; all 38 grouped profiles and source notes preserved verbatim in hidden archive. Exact source readback passed. Same layout as IMFDB5; portraits, individual handbook links, live visual and independent Editor verification outstanding. Two of eleven pages updated.
