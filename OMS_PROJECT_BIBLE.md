@@ -438,3 +438,7 @@ CEO approved Education & Coaching Global as OMS department name. Reception doorw
 
 ## 21 December 2026 — Education leadership and Global Coaching
 CEO appointed Alan Watts as fictional OMS Head of Education, overseeing Education & Coaching Global. Global Coaching is a distinct joint project run by Brendan and Adam, not by Alan; equal input on joint research and conference work. Existing Coaching Bible V0.23 remains authoritative for coaching research; six worldwide conference candidates and target three presentations in 2027–28, subject to joint agreement. Department hub labels and leadership added at 4efdff037c8e8753f1da2e5b273dc8a5e7e1df49; exact source readback passed. Existing Bible link preserved. No school material republished, spending, or representation of Adam's consent to commercial activity. Live visual and independent Editor verification outstanding. Next: inventory resources and recover remaining original frameworks before research drafting.
+
+
+## 22 December 2026 — Lunar Maudeyverse doors and execution rule
+CEO authorised two yellow doors side by side at top left of lunar opening, linking IMFDB5 and Space Heaven starter pages with return links. Homepage commit 19beee8255ab57c39df03af0ea4bcc812cf95cf5; exact source readback passed. Original image retained. Live browser and independent Editor verification outstanding; not certified. Execution rule: once authorised, investigate, execute, commit, verify, bank and report without repeated approval; stop only for genuine blockers or essential decisions. No invented completion claims.
