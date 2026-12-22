@@ -442,3 +442,5 @@ CEO appointed Alan Watts as fictional OMS Head of Education, overseeing Educatio
 
 ## 22 December 2026 — Lunar Maudeyverse doors and execution rule
 CEO authorised two yellow doors side by side at top left of lunar opening, linking IMFDB5 and Space Heaven starter pages with return links. Homepage commit 19beee8255ab57c39df03af0ea4bcc812cf95cf5; exact source readback passed. Original image retained. Live browser and independent Editor verification outstanding; not certified. Execution rule: once authorised, investigate, execute, commit, verify, bank and report without repeated approval; stop only for genuine blockers or essential decisions. No invented completion claims.
+
+22 December — CEO screenshot showed missing lunar doors. Source inspection identified entrance button z-index 2147483647 obscuring navigation at 20. Scoped button to z-index 0 and fixed portal navigation above it. Commit 3618030ee4578365f3918bec3a1094004396ebf7 exact readback passed; live retest and independent Editor pending.
