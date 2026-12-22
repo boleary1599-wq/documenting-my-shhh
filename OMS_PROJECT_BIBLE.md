@@ -458,3 +458,6 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 22 December — Edge of Space Time working gallery published: 51 visible historical profile cards across seven exhibit groups, S5/6/10/12 I/II and S10 register evidence. Four research sweeps; fifth performed-transcript sweep outstanding. Contradictory deaths and repeated era entries labelled. Initials placeholders; Springfield onward door retained. Commit 10218be65c00bfc448a419c35b17f70696eb7ba5; exact readback passed. Live visual and independent Editor review pending. CEO requested overnight checkpoint here; next Springfield after outstanding audit.
+
+
+23 December — IMFDB5 minimalist arrival and compact character directory implemented in 5f34d8ce8c0dce8580b8994254bc34e25db9eb78. Factory HQ icon, onward yellow door, title and Characters scroll link; four columns, five-row viewport sizing, initials beside names. All 57 original profile cards and source notes retained verbatim in hidden archive. Exact source readback passed. Individual handbook links, portraits, live visual and independent Editor verification outstanding. Other ten pages unchanged.
