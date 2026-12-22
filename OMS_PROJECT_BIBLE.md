@@ -464,3 +464,6 @@ CEO authorised two yellow doors side by side at top left of lunar opening, linki
 
 
 23 December — Space Heaven minimalist arrival and directory committed 5601cbbee1d17bc5819b157d31afe17cd26bf49b; all 38 grouped profiles and source notes preserved verbatim in hidden archive. Exact source readback passed. Same layout as IMFDB5; portraits, individual handbook links, live visual and independent Editor verification outstanding. Two of eleven pages updated.
+
+
+23 December — Edge of Space Time minimalist arrival and directory committed 3b9d68077591fa6ea3b2315ba7a0854c69b84026; all 51 historical profiles and source notes preserved verbatim in hidden archive. Springfield onward retained. Exact source readback passed. Portraits, individual handbook links, live visual and independent Editor verification outstanding. Three of eleven pages updated.
